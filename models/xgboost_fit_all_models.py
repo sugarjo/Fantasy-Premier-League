@@ -24,7 +24,7 @@ from fpl_model_utils import (GROW_POLICY, TEMPORAL_FEATURES, UNKNOWN_FEATURES, L
                              select_columns, fit_xgboost, training_metadata, remove_out_of_range)
 
 #runs the update
-update_hyperparams = True
+update_hyperparams = False
 #retrain but does not check the updated hyperparams
 check_hyperparameters = True
 

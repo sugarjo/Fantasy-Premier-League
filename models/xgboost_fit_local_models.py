@@ -35,13 +35,13 @@ except:
     main_directory = r'C:\Users\jorgels\Git\Fantasy-Premier-League'
 
 #optimize everything. Typically used when hyperparams ranges change. Does not predict new points
-optimize_mode = True
+optimize_mode = False
 
 #this will exclude the players with frozen data
 exclude_frozen_players = False
 
 current_season = '2026-27'
-max_temporal_window = 12
+max_temporal_window = 9
 
 
 #optimize hyperparameters. uses the data of the current player (set in the loop below)
@@ -400,22 +400,21 @@ for ind, name in enumerate(unique_names[::-1]):
         temporal_window = max_temporal_window
         
         
-    space={'max_depth': hp.qloguniform("max_depth", np.log(1), np.log(90), 1), 
-            'min_split_loss': hp.loguniform('min_split_loss', np.log(0.001), np.log(20)), #log?
-            'reg_lambda' : hp.uniform('reg_lambda', 0, 650),
-            'reg_alpha': hp.uniform('reg_alpha', 0.01, 30),
-            'min_child_weight' : hp.uniform('min_child_weight', 0, 15),
-            'learning_rate': hp.loguniform('learning_rate', np.log(0.001), np.log(5.5)),
-            'subsample': hp.uniform('subsample', 0.1, 1),
+    space={'max_depth': hp.qloguniform("max_depth", np.log(1), np.log(60), 1),  #not above 60
+            'min_split_loss': hp.loguniform('min_split_loss', np.log(0.001), np.log(5)), #not above 20
+            'reg_lambda' : hp.uniform('reg_lambda', 0, 800), #not below 650?
+            'reg_alpha': hp.uniform('reg_alpha', 0.01, 50), #not below 30?
+            'min_child_weight' : hp.uniform('min_child_weight', 0, 20), #not below 14?"
+            'learning_rate': hp.loguniform('learning_rate', np.log(0.001), np.log(3)), #not above 3
             'colsample_bytree': hp.uniform('colsample_bytree', 0.1, 1),
             'colsample_bylevel': hp.uniform('colsample_bylevel', 0.1, 1),
             'colsample_bynode': hp.uniform('colsample_bynode', 0.1, 1),
-            'early_stopping_rounds': hp.quniform("early_stopping_rounds", 1, 500, 1),
+            'early_stopping_rounds': hp.quniform("early_stopping_rounds", 1, 300, 1), #not above 300
             'eval_fraction': hp.uniform('eval_fraction', min_eval_fraction, 0.51),
-            'n_estimators': hp.quniform('n_estimators', 2, 300000, 1), #up
-            'max_delta_step': hp.uniform('max_delta_step', 0, 10500),
-            'grow_policy': hp.choice('grow_policy', [0, 1]), #1
-            'max_leaves': hp.quniform('max_leaves', 0, 2500, 1), #up
+            'n_estimators': hp.quniform('n_estimators', 2, 400000, 1), #up
+            'max_delta_step': hp.uniform('max_delta_step', 0, 12500), #not below 10000
+            'grow_policy': hp.choice('grow_policy', [0, 1]), 
+            'max_leaves': hp.quniform('max_leaves', 0, 3500, 1), #not below 2500
             'max_bin':  hp.qloguniform('max_bin', np.log(2), np.log(40), 1),
             'temporal_window': hp.quniform('temporal_window', 1, temporal_window, 1),
         }
@@ -471,7 +470,7 @@ for ind, name in enumerate(unique_names[::-1]):
                             algo = atpe.suggest,
                             trials = trials,
                             max_evals=99999999,
-                            early_stop_fn=no_progress_loss(40)
+                            early_stop_fn=no_progress_loss(20)
                             )
             
             loss = trials.best_trial['result']['loss']

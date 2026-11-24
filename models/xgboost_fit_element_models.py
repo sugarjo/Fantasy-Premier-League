@@ -26,7 +26,7 @@ from fpl_model_utils import (GROW_POLICY, TEMPORAL_FEATURES, UNKNOWN_FEATURES, L
 
 directories = r'C:\Users\jorgels\Github\Fantasy-Premier-League\data'
 
-update_hyperparams = True
+update_hyperparams = False
 check_hyperparameters = True
 
 #loss of the hyperparameter search: rmse + w_bias * max(bias, 0) + w_regret * regret.
