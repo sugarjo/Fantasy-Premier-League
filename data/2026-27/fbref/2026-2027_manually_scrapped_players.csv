@@ -1,483 +1,485 @@
 ﻿Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-1;Brenden Aaronson;us USA;Leeds United;26-027;2000;8;3;289;03.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-2;Tammy Abraham;eng ENG;Aston Villa;29-047;1997;4;0;74;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-3;Joshua Acheampong;eng ENG;Chelsea;20-197;2006;8;6;583;06.mai;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-4;Tyler Adams;us USA;Bournemouth;27-277;1999;10;8;729;08.jan;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
-5;Tosin Adarabioyo;eng ENG;Tottenham;29-055;1997;2;1;76;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-6;Amine Adli;ma MAR;Bournemouth;26-192;2000;4;0;25;0.3;1;0;1;1;0;0;0;0;mar.60;0.00;mar.60;mar.60;mar.60;Matches
-7;David Affengruber;at AUT;Fulham;25-244;2001;7;7;630;7.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-8;Honest Ahanor;it ITA;Crystal Palace;18-268;2008;3;2;161;01.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-9;Jules Ahoka;cd COD;Sunderland;20-194;2006;2;0;113;01.mar;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-10;Ola Aina;ng NGA;Nottingham;30-041;1996;6;6;433;04.aug;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
-11;Semi Ajayi;ng NGA;Hull City;33-009;1993;10;10;851;09.mai;1;0;1;1;0;0;2;0;0.11;0.00;0.11;0.11;0.11;Matches
-12;Kristoffer Ajer;no NOR;Brentford;28-215;1998;10;10;900;10.0;1;0;1;1;0;0;3;0;0.10;0.00;0.10;0.10;0.10;Matches
-13;Chuba Akpom;eng ENG;Ipswich Town;31-040;1995;8;0;125;01.apr;1;0;1;1;0;0;0;0;0.72;0.00;0.72;0.72;0.72;Matches
-14;Carlos Alcaraz;ar ARG;Everton;23-353;2002;5;0;17;0.2;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-15;Omar Alderete;py PAR;Sunderland;29-327;1996;4;2;210;02.mar;0;0;0;0;0;0;3;1;0.00;0.00;0.00;0.00;0.00;Matches
-16;Mohamed Ali Cho;fr FRA;Hull City;22-303;2004;7;1;192;02.jan;1;0;1;1;0;0;0;0;0.47;0.00;0.47;0.47;0.47;Matches
-17;Alisson;br BRA;Liverpool;34-047;1992;10;10;900;10.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-18;Allan;br BRA;Manchester City;22-213;2004;2;0;23;0.3;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-19;Alysson;br BRA;Aston Villa;20-197;2006;9;4;333;03.jul;2;0;2;2;0;0;2;0;0.54;0.00;0.54;0.54;0.54;Matches
-20;Aurèle Amenda;ch SUI;Coventry City;23-110;2003;4;4;360;4.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-21;Ethan Ampadu;wls WAL;Leeds United;26-065;2000;10;10;900;10.0;0;0;0;0;0;0;4;0;0.00;0.00;0.00;0.00;0.00;Matches
-22;Joachim Andersen;dk DEN;Fulham;30-171;1996;3;2;191;02.jan;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-23;Elliot Anderson;eng ENG;Manchester City;24-012;2002;10;9;787;08.jul;0;1;1;0;0;0;2;0;0.00;0.11;0.11;0.00;0.11;Matches
-24;Manuel Ángel;es ESP;Fulham;22-248;2004;1;0;20;0.2;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-25;Nilson Angulo;ec ECU;Sunderland;23-152;2003;9;8;522;05.aug;1;1;2;1;0;0;2;0;0.17;0.17;0.34;0.17;0.34;Matches
+1;Brenden Aaronson;us USA;Leeds United;26-033;2000;9;3;307;03.apr;1;0;1;1;0;0;0;0;0.29;0.00;0.29;0.29;0.29;Matches
+2;Tammy Abraham;eng ENG;Aston Villa;29-053;1997;4;0;74;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+3;Joshua Acheampong;eng ENG;Chelsea;20-203;2006;9;7;655;07.mar;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+4;Tyler Adams;us USA;Bournemouth;27-283;1999;11;9;797;08.sep;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+5;Tosin Adarabioyo;eng ENG;Tottenham;29-061;1997;2;1;76;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+6;Amine Adli;ma MAR;Bournemouth;26-198;2000;4;0;25;0.3;1;0;1;1;0;0;0;0;mar.60;0.00;mar.60;mar.60;mar.60;Matches
+7;David Affengruber;at AUT;Fulham;25-250;2001;8;8;720;8.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+8;Honest Ahanor;it ITA;Crystal Palace;18-274;2008;3;2;161;01.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+9;Jules Ahoka;cd COD;Sunderland;20-200;2006;3;1;203;02.mar;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+10;Ola Aina;ng NGA;Nottingham;30-047;1996;7;6;442;04.sep;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+11;Semi Ajayi;ng NGA;Hull City;33-015;1993;11;11;941;10.mai;1;0;1;1;0;0;2;0;0.10;0.00;0.10;0.10;0.10;Matches
+12;Kristoffer Ajer;no NOR;Brentford;28-221;1998;11;11;990;11.0;1;0;1;1;0;0;3;0;0.09;0.00;0.09;0.09;0.09;Matches
+13;Chuba Akpom;eng ENG;Ipswich Town;31-046;1995;8;0;125;01.apr;1;0;1;1;0;0;0;0;0.72;0.00;0.72;0.72;0.72;Matches
+14;Carlos Alcaraz;ar ARG;Everton;23-359;2002;5;0;17;0.2;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+15;Omar Alderete;py PAR;Sunderland;29-333;1996;4;2;210;02.mar;0;0;0;0;0;0;3;1;0.00;0.00;0.00;0.00;0.00;Matches
+16;Mohamed Ali Cho;fr FRA;Hull City;22-309;2004;8;2;237;02.jun;1;0;1;1;0;0;0;0;0.38;0.00;0.38;0.38;0.38;Matches
+17;Alisson;br BRA;Liverpool;34-053;1992;11;11;990;11.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+18;Allan;br BRA;Manchester City;22-219;2004;3;0;36;0.4;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+19;Alysson;br BRA;Aston Villa;20-203;2006;10;5;423;04.jul;2;0;2;2;0;0;2;0;0.43;0.00;0.43;0.43;0.43;Matches
+20;Aurèle Amenda;ch SUI;Coventry City;23-116;2003;4;4;360;4.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+21;Ethan Ampadu;wls WAL;Leeds United;26-071;2000;11;11;990;11.0;0;0;0;0;0;0;4;0;0.00;0.00;0.00;0.00;0.00;Matches
+22;Joachim Andersen;dk DEN;Fulham;30-177;1996;3;2;191;02.jan;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+23;Elliot Anderson;eng ENG;Manchester City;24-018;2002;11;10;877;09.jul;1;1;2;1;0;0;2;0;0.10;0.10;0.21;0.10;0.21;Matches
+24;Manuel Ángel;es ESP;Fulham;22-254;2004;1;0;20;0.2;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+25;Nilson Angulo;ec ECU;Sunderland;23-158;2003;10;8;536;6.0;1;1;2;1;0;0;3;0;0.17;0.17;0.34;0.17;0.34;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-26;Jaidon Anthony;eng ENG;Brentford;26-352;1999;9;5;476;05.mar;1;2;3;1;0;0;1;0;0.19;0.38;0.57;0.19;0.57;Matches
-27;Ronald Araújo;uy URU;Liverpool;27-256;1999;10;8;664;07.apr;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
-28;Harrison Armstrong;eng ENG;Everton;19-303;2007;10;10;858;09.mai;0;1;1;0;0;0;3;0;0.00;0.10;0.10;0.00;0.10;Matches
-29;Taiwo Awoniyi;ng NGA;Coventry City;29-098;1997;8;5;445;04.sep;1;0;1;1;0;0;0;1;0.20;0.00;0.20;0.20;0.20;Matches
-30;Yasin Ayari;se SWE;Brighton;23-043;2003;9;9;741;08.feb;3;0;3;3;0;0;1;0;0.36;0.00;0.36;0.36;0.36;Matches
-31;Carlos Baleba;cm CMR;Manchester Utd;22-319;2004;4;3;233;02.jun;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-32;Daniel Ballard;nir NIR;Sunderland;27-057;1999;5;5;450;5.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-33;Aladji Bamba;fr FRA;Newcastle;20-127;2006;3;0;30;0.3;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-34;Valentín Barco;ar ARG;Chelsea;22-118;2004;4;1;121;01.mar;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-35;Bradley Barcola;fr FRA;Liverpool;24-077;2002;8;7;580;06.apr;0;3;3;0;0;0;3;0;0.00;0.47;0.47;0.00;0.47;Matches
-36;Melvin Bard;fr FRA;Leeds United;26-012;2000;2;0;64;0.7;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-37;Ross Barkley;eng ENG;Aston Villa;32-348;1993;10;4;390;04.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-38;Harvey Barnes;eng ENG;Newcastle;28-344;1997;10;10;885;09.aug;2;2;4;2;0;0;0;0;0.20;0.20;0.41;0.20;0.41;Matches
-39;Thierno Barry;fr FRA;Everton;24-028;2002;10;10;851;09.mai;6;1;7;6;0;0;0;0;0.63;0.11;0.74;0.63;0.74;Matches
-40;Calvin Bassey;ng NGA;Fulham;26-322;1999;10;10;900;10.0;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
-41;Bachir Belloumi;dz ALG;Hull City;24-170;2002;9;8;686;07.jun;3;2;5;3;0;0;1;0;0.39;0.26;0.66;0.39;0.66;Matches
-42;Walter Benítez;ar ARG;Crystal Palace;33-303;1993;5;5;450;5.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-43;Rodrigo Bentancur;uy URU;Tottenham;29-146;1997;7;4;408;04.mai;0;0;0;0;0;0;0;1;0.00;0.00;0.00;0.00;0.00;Matches
-44;Sander Berge;no NOR;Fulham;28-277;1998;10;8;738;08.feb;0;1;1;0;0;0;1;0;0.00;0.12;0.12;0.00;0.12;Matches
-45;Lucas Bergvall;se SWE;Tottenham;20-289;2006;4;2;145;01.jun;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-46;Beto;gw GNB;Everton;28-291;1998;2;0;33;0.4;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-47;Jaka Bijol;si SVN;Leeds United;27-286;1999;5;3;260;02.sep;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-48;Marco Bizot;nl NED;Aston Villa;35-253;1991;1;1;90;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-49;Oscar Bobb;no NOR;Fulham;23-129;2003;10;10;729;08.jan;1;0;1;1;0;0;0;0;0.12;0.00;0.12;0.12;0.12;Matches
-50;Lamare Bogarde;nl NED;Aston Villa;22-317;2004;1;0;17;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+26;Jaidon Anthony;eng ENG;Brentford;26-358;1999;10;6;556;06.feb;1;4;5;1;0;0;1;0;0.16;0.65;0.81;0.16;0.81;Matches
+27;Ronald Araújo;uy URU;Liverpool;27-262;1999;11;9;748;08.mar;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+28;Harrison Armstrong;eng ENG;Everton;19-309;2007;11;11;948;10.mai;0;1;1;0;0;0;3;0;0.00;0.09;0.09;0.00;0.09;Matches
+29;Kepa Arrizabalaga;es ESP;Arsenal;32-052;1994;1;0;21;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+30;Taiwo Awoniyi;ng NGA;Coventry City;29-104;1997;9;6;490;05.apr;2;0;2;2;0;0;0;1;0.37;0.00;0.37;0.37;0.37;Matches
+31;Yasin Ayari;se SWE;Brighton;23-049;2003;10;10;807;9.0;3;0;3;3;0;0;1;0;0.33;0.00;0.33;0.33;0.33;Matches
+32;Carlos Baleba;cm CMR;Manchester Utd;22-325;2004;4;3;233;02.jun;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+33;Daniel Ballard;nir NIR;Sunderland;27-063;1999;5;5;450;5.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+34;Aladji Bamba;fr FRA;Newcastle;20-133;2006;3;0;30;0.3;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+35;Valentín Barco;ar ARG;Chelsea;22-124;2004;4;1;121;01.mar;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+36;Bradley Barcola;fr FRA;Liverpool;24-083;2002;9;8;651;07.feb;0;4;4;0;0;0;4;0;0.00;0.55;0.55;0.00;0.55;Matches
+37;Melvin Bard;fr FRA;Leeds United;26-018;2000;3;0;65;0.7;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+38;Ross Barkley;eng ENG;Aston Villa;32-354;1993;11;4;408;04.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+39;Harvey Barnes;eng ENG;Newcastle;28-350;1997;11;11;975;10.aug;3;2;5;3;0;0;1;0;0.28;0.18;0.46;0.28;0.46;Matches
+40;Thierno Barry;fr FRA;Everton;24-034;2002;11;11;919;10.feb;6;1;7;6;0;0;0;0;0.59;0.10;0.69;0.59;0.69;Matches
+41;Calvin Bassey;ng NGA;Fulham;26-328;1999;11;11;990;11.0;0;0;0;0;0;0;4;0;0.00;0.00;0.00;0.00;0.00;Matches
+42;Bachir Belloumi;dz ALG;Hull City;24-176;2002;10;9;776;08.jun;3;3;6;3;0;0;1;0;0.35;0.35;0.70;0.35;0.70;Matches
+43;Walter Benítez;ar ARG;Crystal Palace;33-309;1993;5;5;450;5.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+44;Rodrigo Bentancur;uy URU;Tottenham;29-152;1997;7;4;408;04.mai;0;0;0;0;0;0;0;1;0.00;0.00;0.00;0.00;0.00;Matches
+45;Sander Berge;no NOR;Fulham;28-283;1998;11;9;828;09.feb;0;1;1;0;0;0;1;0;0.00;0.11;0.11;0.00;0.11;Matches
+46;Lucas Bergvall;se SWE;Tottenham;20-295;2006;5;2;172;01.sep;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+47;Beto;gw GNB;Everton;28-297;1998;2;0;33;0.4;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+48;Jaka Bijol;si SVN;Leeds United;27-292;1999;5;3;260;02.sep;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+49;Marco Bizot;nl NED;Aston Villa;35-259;1991;1;1;90;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+50;Oscar Bobb;no NOR;Fulham;23-135;2003;11;11;805;08.sep;1;1;2;1;0;0;0;0;0.11;0.11;0.22;0.11;0.22;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-51;Jayden Bogle;eng ENG;Leeds United;26-114;2000;10;10;810;9.0;2;0;2;2;0;0;3;0;0.22;0.00;0.22;0.22;0.22;Matches
-52;Olivier Boscagli;fr FRA;Brighton;29-000;1997;10;10;781;08.jul;0;1;1;0;0;0;4;0;0.00;0.12;0.12;0.00;0.12;Matches
-53;Sven Botman;nl NED;Newcastle;26-310;2000;7;7;630;7.0;1;0;1;1;0;0;2;0;0.14;0.00;0.14;0.14;0.14;Matches
-54;Ayyoub Bouaddi;ma MAR;Manchester City;19-047;2007;5;2;179;2.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-55;Kaden Braithwaite;eng ENG;Manchester City;18-283;2008;1;0;2;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-56;Jarrad Branthwaite;eng ENG;Everton;24-144;2002;9;9;799;08.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-57;Brian Brobbey;nl NED;Sunderland;24-290;2002;8;8;621;06.sep;3;0;3;3;0;0;2;0;0.43;0.00;0.43;0.43;0.43;Matches
-58;David Brooks;wls WAL;Bournemouth;29-133;1997;5;1;94;1.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-59;Emi Buendía;ar ARG;Aston Villa;29-328;1996;9;7;585;06.mai;1;0;1;1;0;0;2;0;0.15;0.00;0.15;0.15;0.15;Matches
-60;Dan Burn;eng ENG;Newcastle;34-193;1992;5;3;272;3.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-61;Moisés Caicedo;ec ECU;Chelsea;25-016;2001;6;5;440;04.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-62;Tom Cairney;sct SCO;Fulham;35-302;1991;3;0;39;0.4;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-63;Riccardo Calafiori;it ITA;Arsenal;24-183;2002;10;9;769;08.mai;1;2;3;1;0;0;0;0;0.12;0.23;0.35;0.12;0.35;Matches
-64;Dominic Calvert-Lewin;eng ENG;Leeds United;29-247;1997;10;10;863;09.jun;3;1;4;3;0;0;3;0;0.31;0.10;0.42;0.31;0.42;Matches
-65;Jaydee Canvot;fr FRA;Crystal Palace;20-112;2006;8;8;720;8.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-66;Fabio Carvalho;pt POR;Brentford;24-080;2002;1;0;4;0.0;1;0;1;1;0;0;0;0;22.50;0.00;22.50;22.50;22.50;Matches
-67;Matty Cash;pl POL;Aston Villa;29-103;1997;8;7;656;07.mar;0;0;0;0;0;0;5;0;0.00;0.00;0.00;0.00;0.00;Matches
-68;Timothy Castagne;be BEL;Fulham;30-348;1995;9;9;750;08.mar;0;1;1;0;0;0;2;0;0.00;0.12;0.12;0.00;0.12;Matches
-69;Shea Charles;nir NIR;Fulham;23-013;2003;10;8;735;08.feb;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-70;Pep Chavarría;es ESP;Chelsea;28-222;1998;8;3;396;04.apr;0;1;1;0;0;0;0;0;0.00;0.23;0.23;0.00;0.23;Matches
-71;Chema;es ESP;Brighton;21-207;2005;7;6;452;5.0;1;1;2;1;0;0;3;0;0.20;0.20;0.40;0.20;0.40;Matches
-72;Sidiki Cherif;fr FRA;Coventry City;19-338;2006;6;3;256;02.aug;1;0;1;1;0;0;0;0;0.35;0.00;0.35;0.35;0.35;Matches
-73;Rayan Cherki;fr FRA;Manchester City;23-093;2003;9;7;564;06.mar;5;2;7;5;0;0;2;0;0.80;0.32;01.des;0.80;01.des;Matches
-74;Federico Chiesa;it ITA;Liverpool;29-024;1997;1;0;3;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-75;Ben Chilwell;eng ENG;Crystal Palace;29-332;1996;2;0;31;0.3;1;0;1;1;0;0;0;0;feb.90;0.00;feb.90;feb.90;feb.90;Matches
+51;Lamare Bogarde;nl NED;Aston Villa;22-323;2004;1;0;17;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+52;Jayden Bogle;eng ENG;Leeds United;26-120;2000;11;11;895;09.sep;2;0;2;2;0;0;4;0;0.20;0.00;0.20;0.20;0.20;Matches
+53;Olivier Boscagli;fr FRA;Brighton;29-006;1997;11;11;847;09.apr;0;1;1;0;0;0;4;0;0.00;0.11;0.11;0.00;0.11;Matches
+54;Sven Botman;nl NED;Newcastle;26-316;2000;8;7;631;7.0;1;0;1;1;0;0;2;0;0.14;0.00;0.14;0.14;0.14;Matches
+55;Ayyoub Bouaddi;ma MAR;Manchester City;19-053;2007;6;3;263;02.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+56;Kaden Braithwaite;eng ENG;Manchester City;18-289;2008;1;0;2;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+57;Jarrad Branthwaite;eng ENG;Everton;24-150;2002;10;10;889;09.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+58;Brian Brobbey;nl NED;Sunderland;24-296;2002;8;8;621;06.sep;3;0;3;3;0;0;2;0;0.43;0.00;0.43;0.43;0.43;Matches
+59;David Brooks;wls WAL;Bournemouth;29-139;1997;5;1;94;1.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+60;Emi Buendía;ar ARG;Aston Villa;29-334;1996;10;8;644;07.feb;1;0;1;1;0;0;2;0;0.14;0.00;0.14;0.14;0.14;Matches
+61;Dan Burn;eng ENG;Newcastle;34-199;1992;6;4;362;4.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+62;Moisés Caicedo;ec ECU;Chelsea;25-022;2001;7;6;461;05.jan;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+63;Tom Cairney;sct SCO;Fulham;35-308;1991;4;0;47;0.5;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+64;Riccardo Calafiori;it ITA;Arsenal;24-189;2002;11;10;859;09.mai;1;2;3;1;0;0;0;0;0.10;0.21;0.31;0.10;0.31;Matches
+65;Dominic Calvert-Lewin;eng ENG;Leeds United;29-253;1997;11;11;953;10.jun;4;2;6;3;1;1;3;0;0.38;0.19;0.57;0.28;0.47;Matches
+66;Jaydee Canvot;fr FRA;Crystal Palace;20-118;2006;9;8;738;08.feb;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+67;Fabio Carvalho;pt POR;Brentford;24-086;2002;2;0;14;0.2;2;0;2;2;0;0;0;0;des.86;0.00;des.86;des.86;des.86;Matches
+68;Matty Cash;pl POL;Aston Villa;29-109;1997;8;7;656;07.mar;0;0;0;0;0;0;5;0;0.00;0.00;0.00;0.00;0.00;Matches
+69;Timothy Castagne;be BEL;Fulham;30-354;1995;9;9;750;08.mar;0;1;1;0;0;0;2;0;0.00;0.12;0.12;0.00;0.12;Matches
+70;Shea Charles;nir NIR;Fulham;23-019;2003;11;9;825;09.feb;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+71;Pep Chavarría;es ESP;Chelsea;28-228;1998;9;4;468;05.feb;0;1;1;0;0;0;0;0;0.00;0.19;0.19;0.00;0.19;Matches
+72;Chema;es ESP;Brighton;21-213;2005;8;7;541;6.0;1;1;2;1;0;0;4;0;0.17;0.17;0.33;0.17;0.33;Matches
+73;Sidiki Cherif;fr FRA;Coventry City;19-344;2006;7;3;301;03.mar;1;0;1;1;0;0;0;0;0.30;0.00;0.30;0.30;0.30;Matches
+74;Rayan Cherki;fr FRA;Manchester City;23-099;2003;10;7;585;06.mai;5;2;7;5;0;0;2;0;0.77;0.31;01.aug;0.77;01.aug;Matches
+75;Federico Chiesa;it ITA;Liverpool;29-030;1997;1;0;3;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-76;Ryan Christie;sct SCO;Bournemouth;31-269;1995;9;5;414;04.jun;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
-77;Jack Clarke;eng ENG;Ipswich Town;25-360;2000;9;2;291;03.feb;2;1;3;1;1;1;1;0;0.62;0.31;0.93;0.31;0.62;Matches
-78;Nathan Collins;ie IRL;Brentford;25-202;2001;4;3;241;02.jul;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-79;Levi Colwill;eng ENG;Chelsea;23-265;2003;9;9;746;08.mar;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-80;Lewis Cook;eng ENG;Bournemouth;29-288;1997;10;4;383;04.mar;0;1;1;0;0;0;2;0;0.00;0.23;0.23;0.00;0.23;Matches
-81;Costinha;pt POR;Brighton;26-237;2000;9;2;361;4.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-82;Lewie Coyle;eng ENG;Hull City;31-034;1995;10;10;728;08.jan;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-83;Matt Crooks;eng ENG;Hull City;32-302;1994;6;5;379;04.feb;0;0;0;0;0;0;5;0;0.00;0.00;0.00;0.00;0.00;Matches
-84;Jorge Cuenca;es ESP;Fulham;27-001;1999;1;1;90;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-85;Matheus Cunha;br BRA;Manchester Utd;27-175;1999;10;8;703;07.aug;1;2;3;1;0;0;0;0;0.13;0.26;0.38;0.13;0.38;Matches
-86;Diogo Dalot;pt POR;Manchester Utd;27-245;1999;10;8;714;07.sep;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-87;Mikkel Damsgaard;dk DEN;Brentford;26-138;2000;8;3;357;4.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-88;Kevin Danso;at AUT;Sunderland;28-060;1998;5;5;376;04.feb;0;0;0;0;0;0;0;1;0.00;0.00;0.00;0.00;0.00;Matches
-89;Jay Dasilva;wls WAL;Coventry City;28-210;1998;10;10;894;09.sep;1;1;2;1;0;0;1;0;0.10;0.10;0.20;0.10;0.20;Matches
-90;Promise David;ca CAN;Brighton;25-138;2001;2;0;24;0.3;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-91;Ben Davies;wls WAL;Tottenham;33-208;1993;2;0;24;0.3;1;0;1;1;0;0;0;0;mar.75;0.00;mar.75;mar.75;mar.75;Matches
-92;Leif Davis;eng ENG;Ipswich Town;26-322;1999;10;10;900;10.0;2;1;3;2;0;0;2;0;0.20;0.10;0.30;0.20;0.30;Matches
-93;Maxim De Cuyper;be BEL;Brighton;25-331;2000;10;10;823;09.jan;2;3;5;2;0;0;3;0;0.22;0.33;0.55;0.22;0.55;Matches
-94;Amar Dedić;ba BIH;Newcastle;24-092;2002;8;7;624;06.sep;0;2;2;0;0;0;1;0;0.00;0.29;0.29;0.00;0.29;Matches
-95;Liam Delap;eng ENG;Nottingham;23-283;2003;9;8;677;07.mai;3;0;3;3;0;0;2;0;0.40;0.00;0.40;0.40;0.40;Matches
-96;Sepp van den Berg;nl NED;Brentford;24-333;2001;4;4;318;03.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-97;Kiernan Dewsbury-Hall;eng ENG;Everton;28-073;1998;10;10;893;09.sep;3;1;4;3;0;0;1;0;0.30;0.10;0.40;0.30;0.40;Matches
-98;Bafodé Diakité;fr FRA;Bournemouth;25-316;2001;4;0;21;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-99;Amad Diallo;ci CIV;Manchester Utd;24-130;2002;5;5;366;04.jan;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-100;Habib Diarra;sn SEN;Sunderland;22-319;2004;4;0;73;0.8;0;1;1;0;0;0;0;0;0.00;jan.23;jan.23;0.00;jan.23;Matches
+76;Ben Chilwell;eng ENG;Crystal Palace;29-338;1996;2;0;31;0.3;1;0;1;1;0;0;0;0;feb.90;0.00;feb.90;feb.90;feb.90;Matches
+77;Ryan Christie;sct SCO;Bournemouth;31-275;1995;10;6;482;05.apr;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+78;Jack Clarke;eng ENG;Ipswich Town;26-001;2000;10;2;325;03.jun;2;1;3;1;1;1;1;0;0.55;0.28;0.83;0.28;0.55;Matches
+79;Nathan Collins;ie IRL;Brentford;25-208;2001;4;3;241;02.jul;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+80;Levi Colwill;eng ENG;Chelsea;23-271;2003;10;10;836;09.mar;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+81;Lewis Cook;eng ENG;Bournemouth;29-294;1997;11;4;405;04.mai;0;1;1;0;0;0;2;0;0.00;0.22;0.22;0.00;0.22;Matches
+82;Costinha;pt POR;Brighton;26-243;2000;10;3;449;5.0;0;0;0;0;0;0;4;1;0.00;0.00;0.00;0.00;0.00;Matches
+83;Lewie Coyle;eng ENG;Hull City;31-040;1995;11;11;811;9.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+84;Matt Crooks;eng ENG;Hull City;32-308;1994;7;6;446;5.0;0;0;0;0;0;0;5;0;0.00;0.00;0.00;0.00;0.00;Matches
+85;Jorge Cuenca;es ESP;Fulham;27-007;1999;1;1;90;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+86;Matheus Cunha;br BRA;Manchester Utd;27-181;1999;11;9;748;08.mar;1;2;3;1;0;0;0;0;0.12;0.24;0.36;0.12;0.36;Matches
+87;Diogo Dalot;pt POR;Manchester Utd;27-251;1999;11;9;804;08.sep;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+88;Mikkel Damsgaard;dk DEN;Brentford;26-144;2000;9;4;447;5.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+89;Kevin Danso;at AUT;Sunderland;28-066;1998;5;5;376;04.feb;0;0;0;0;0;0;0;1;0.00;0.00;0.00;0.00;0.00;Matches
+90;Jay Dasilva;wls WAL;Coventry City;28-216;1998;10;10;894;09.sep;1;1;2;1;0;0;1;0;0.10;0.10;0.20;0.10;0.20;Matches
+91;Promise David;ca CAN;Brighton;25-144;2001;2;0;24;0.3;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+92;Ben Davies;wls WAL;Tottenham;33-214;1993;2;0;24;0.3;1;0;1;1;0;0;0;0;mar.75;0.00;mar.75;mar.75;mar.75;Matches
+93;Leif Davis;eng ENG;Ipswich Town;26-328;1999;11;11;982;10.sep;2;1;3;2;0;0;2;0;0.18;0.09;0.27;0.18;0.27;Matches
+94;Maxim De Cuyper;be BEL;Brighton;25-337;2000;11;11;913;10.jan;2;3;5;2;0;0;3;0;0.20;0.30;0.49;0.20;0.49;Matches
+95;Amar Dedić;ba BIH;Newcastle;24-098;2002;9;8;669;07.apr;0;2;2;0;0;0;2;0;0.00;0.27;0.27;0.00;0.27;Matches
+96;Liam Delap;eng ENG;Nottingham;23-289;2003;10;9;767;08.mai;3;0;3;3;0;0;3;0;0.35;0.00;0.35;0.35;0.35;Matches
+97;Sepp van den Berg;nl NED;Brentford;24-339;2001;5;5;408;04.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+98;Kiernan Dewsbury-Hall;eng ENG;Everton;28-079;1998;11;11;961;10.jul;3;1;4;3;0;0;1;0;0.28;0.09;0.37;0.28;0.37;Matches
+99;Bafodé Diakité;fr FRA;Bournemouth;25-322;2001;5;0;25;0.3;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+100;Amad Diallo;ci CIV;Manchester Utd;24-136;2002;5;5;366;04.jan;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-101;Rúben Dias;pt POR;Manchester City;29-188;1997;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-102;Tyler Dibling;eng ENG;Everton;20-251;2006;4;1;121;01.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-103;Ousmane Diomande;ci CIV;Nottingham;22-349;2003;5;4;343;03.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-104;Issa Diop;ma MAR;Ipswich Town;29-313;1997;10;10;900;10.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-105;El Hadji Malick Diouf;sn SEN;Brentford;21-325;2004;6;1;190;02.jan;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-106;Axel Disasi;fr FRA;Crystal Palace;28-252;1998;6;5;409;04.mai;0;0;0;0;0;0;0;1;0.00;0.00;0.00;0.00;0.00;Matches
-107;Jeremy Doku;be BEL;Manchester City;24-175;2002;6;4;397;04.apr;1;1;2;1;0;0;0;0;0.23;0.23;0.45;0.23;0.45;Matches
-108;Nicolás Domínguez;ar ARG;Nottingham;28-143;1998;2;1;74;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-109;Gianluigi Donnarumma;it ITA;Manchester City;27-266;1999;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-110;Patrick Dorgu;dk DEN;Manchester Utd;22-023;2004;6;2;199;02.feb;1;2;3;1;0;0;1;0;0.45;0.90;jan.36;0.45;jan.36;Matches
-111;Max Dowman;eng ENG;Arsenal;16-322;2009;2;0;21;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-112;Cody Drameh;eng ENG;Hull City;24-345;2001;2;0;66;0.7;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-113;Lewis Dunk;eng ENG;Brighton;34-362;1991;9;8;750;08.mar;1;0;1;1;0;0;2;0;0.12;0.00;0.12;0.12;0.12;Matches
-114;John Egan;ie IRL;Hull City;34-029;1992;10;10;842;09.apr;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-115;Sindre Egeli;no NOR;Ipswich Town;20-150;2006;2;0;21;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-116;Anthony Elanga;se SWE;Newcastle;24-205;2002;6;4;326;03.jun;2;0;2;2;0;0;1;0;0.55;0.00;0.55;0.55;0.55;Matches
-117;Nico Elvedi;ch SUI;Leeds United;30-049;1996;8;7;682;07.jun;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-118;Emanuel Emegha;nl NED;Chelsea;23-288;2003;1;0;4;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-119;Emersonn;br BRA;Ipswich Town;22-125;2004;10;10;653;07.mar;2;1;3;2;0;0;0;0;0.28;0.14;0.41;0.28;0.41;Matches
-120;Julio Enciso;py PAR;Ipswich Town;22-299;2004;10;10;824;09.feb;2;2;4;2;0;0;3;0;0.22;0.22;0.44;0.22;0.44;Matches
-121;Evanilson;br BRA;Bournemouth;27-043;1999;10;10;836;09.mar;5;4;9;5;0;0;1;0;0.54;0.43;0.97;0.54;0.97;Matches
-122;Milan van Ewijk;nl NED;Coventry City;26-071;2000;9;9;810;9.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-123;Eberechi Eze;eng ENG;Arsenal;28-142;1998;7;2;234;02.jun;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-124;Abdul Fatawu Issahaku;gh GHA;Ipswich Town;22-255;2004;9;7;539;6.0;0;1;1;0;0;0;4;1;0.00;0.17;0.17;0.00;0.17;Matches
-125;Bruno Fernandes;pt POR;Manchester Utd;32-071;1994;9;9;810;9.0;4;2;6;2;2;2;2;0;0.44;0.22;0.67;0.22;0.44;Matches
+101;Habib Diarra;sn SEN;Sunderland;22-325;2004;4;0;73;0.8;0;1;1;0;0;0;0;0;0.00;jan.23;jan.23;0.00;jan.23;Matches
+102;Rúben Dias;pt POR;Manchester City;29-194;1997;11;11;990;11.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+103;Tyler Dibling;eng ENG;Everton;20-257;2006;4;1;121;01.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+104;Ousmane Diomande;ci CIV;Nottingham;22-355;2003;5;4;343;03.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+105;Issa Diop;ma MAR;Ipswich Town;29-319;1997;11;11;990;11.0;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+106;El Hadji Malick Diouf;sn SEN;Brentford;21-331;2004;7;1;207;02.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+107;Axel Disasi;fr FRA;Crystal Palace;28-258;1998;7;6;499;05.mai;0;0;0;0;0;0;0;1;0.00;0.00;0.00;0.00;0.00;Matches
+108;Jeremy Doku;be BEL;Manchester City;24-181;2002;7;5;487;05.apr;1;1;2;1;0;0;0;0;0.18;0.18;0.37;0.18;0.37;Matches
+109;Nicolás Domínguez;ar ARG;Nottingham;28-149;1998;2;1;74;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+110;Gianluigi Donnarumma;it ITA;Manchester City;27-272;1999;11;11;990;11.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+111;Patrick Dorgu;dk DEN;Manchester Utd;22-029;2004;7;3;263;02.sep;1;2;3;1;0;0;1;0;0.34;0.68;01.mar;0.34;01.mar;Matches
+112;Max Dowman;eng ENG;Arsenal;16-328;2009;2;0;21;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+113;Cody Drameh;eng ENG;Hull City;24-351;2001;2;0;66;0.7;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+114;Lewis Dunk;eng ENG;Brighton;35-003;1991;10;9;840;09.mar;1;0;1;1;0;0;2;0;0.11;0.00;0.11;0.11;0.11;Matches
+115;John Egan;ie IRL;Hull City;34-035;1992;10;10;842;09.apr;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+116;Sindre Egeli;no NOR;Ipswich Town;20-156;2006;2;0;21;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+117;Anthony Elanga;se SWE;Newcastle;24-211;2002;7;4;371;04.jan;2;0;2;2;0;0;1;0;0.49;0.00;0.49;0.49;0.49;Matches
+118;Nico Elvedi;ch SUI;Leeds United;30-055;1996;9;8;772;08.jun;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+119;Emanuel Emegha;nl NED;Chelsea;23-294;2003;2;1;67;0.7;1;0;1;1;0;0;0;0;jan.34;0.00;jan.34;jan.34;jan.34;Matches
+120;Emersonn;br BRA;Ipswich Town;22-131;2004;11;10;670;07.apr;2;1;3;2;0;0;0;0;0.27;0.13;0.40;0.27;0.40;Matches
+121;Julio Enciso;py PAR;Ipswich Town;22-305;2004;11;11;914;10.feb;2;2;4;2;0;0;3;0;0.20;0.20;0.39;0.20;0.39;Matches
+122;Evanilson;br BRA;Bournemouth;27-049;1999;11;11;926;10.mar;6;4;10;6;0;0;1;0;0.58;0.39;0.97;0.58;0.97;Matches
+123;Milan van Ewijk;nl NED;Coventry City;26-077;2000;10;10;900;10.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+124;Eberechi Eze;eng ENG;Arsenal;28-148;1998;8;3;303;03.apr;1;0;1;1;0;0;0;0;0.30;0.00;0.30;0.30;0.30;Matches
+125;Abdul Fatawu Issahaku;gh GHA;Ipswich Town;22-261;2004;10;7;574;06.apr;0;1;1;0;0;0;4;1;0.00;0.16;0.16;0.00;0.16;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-126;Mateus Fernandes;pt POR;Tottenham;22-131;2004;10;6;515;05.jul;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-127;Enzo Fernández;ar ARG;Manchester City;25-305;2001;8;7;596;06.jun;1;0;1;1;0;0;1;0;0.15;0.00;0.15;0.15;0.15;Matches
-128;Enzo Fernández;ar ARG;Chelsea;25-305;2001;1;0;26;0.3;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-129;Matias Fernandez-Pardo;be BEL;Newcastle;21-288;2005;6;4;320;03.jun;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-130;Zian Flemming;nl NED;Ipswich Town;28-109;1998;8;0;177;2.0;2;0;2;1;1;1;2;0;01.feb;0.00;01.feb;0.51;0.51;Matches
-131;Phil Foden;eng ENG;Manchester City;26-174;2000;8;4;364;4.0;1;2;3;1;0;0;1;1;0.25;0.49;0.74;0.25;0.74;Matches
-132;Malick Fofana;be BEL;Sunderland;21-232;2005;5;0;136;01.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-133;Wesley Fofana;fr FRA;Chelsea;25-336;2000;6;6;492;05.mai;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-134;Jeremie Frimpong;nl NED;Liverpool;25-343;2000;5;2;201;02.feb;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-135;Darnell Furlong;eng ENG;Ipswich Town;31-018;1995;1;0;18;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-136;Cody Gakpo;nl NED;Liverpool;27-195;1999;8;7;602;06.jul;1;3;4;1;0;0;0;0;0.15;0.45;0.60;0.15;0.60;Matches
-137;Conor Gallagher;eng ENG;Tottenham;26-285;2000;8;3;321;03.jun;1;0;1;1;0;0;3;0;0.28;0.00;0.28;0.28;0.28;Matches
-138;Ben Gannon-Doak;sct SCO;Bournemouth;21-007;2005;7;0;91;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-139;Gonzalo García;es ESP;Fulham;22-239;2004;10;10;818;09.jan;1;0;1;1;0;0;0;0;0.11;0.00;0.11;0.11;0.11;Matches
-140;Alejandro Garnacho;ar ARG;Aston Villa;22-140;2004;4;0;38;0.4;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-141;James Garner;eng ENG;Everton;25-250;2001;10;9;779;08.jul;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
-142;Yann Gboho;ci CIV;Coventry City;25-308;2001;2;2;143;01.jun;1;0;1;1;0;0;0;0;0.63;0.00;0.63;0.63;0.63;Matches
-143;Joe Gelhardt;eng ENG;Hull City;24-198;2002;6;1;131;01.mai;1;0;1;1;0;0;0;0;0.69;0.00;0.69;0.69;0.69;Matches
-144;Tyrique George;eng ENG;Everton;20-287;2006;10;7;639;07.jan;1;0;1;1;0;0;1;0;0.14;0.00;0.14;0.14;0.14;Matches
-145;Morgan Gibbs-White;eng ENG;Nottingham;26-295;2000;9;9;810;9.0;1;3;4;0;1;1;0;0;0.11;0.33;0.44;0.00;0.33;Matches
-146;Ryan Giles;eng ENG;Hull City;26-296;2000;10;8;700;07.aug;0;1;1;0;0;0;1;0;0.00;0.13;0.13;0.00;0.13;Matches
-147;João Gomes;br BRA;Aston Villa;25-279;2001;7;5;404;04.mai;0;1;1;0;0;0;2;1;0.00;0.22;0.22;0.00;0.22;Matches
-148;Diego Gómez;py PAR;Brighton;23-236;2003;10;10;872;09.jul;2;2;4;2;0;0;0;0;0.21;0.21;0.41;0.21;0.41;Matches
-149;Joe Gomez;eng ENG;Liverpool;29-179;1997;3;0;16;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-150;Nicolás González;es ESP;Newcastle;24-319;2002;8;8;557;06.feb;0;1;1;0;0;0;3;0;0.00;0.16;0.16;0.00;0.16;Matches
+126;Bruno Fernandes;pt POR;Manchester Utd;32-077;1994;10;10;900;10.0;4;2;6;2;2;2;2;0;0.40;0.20;0.60;0.20;0.40;Matches
+127;Mateus Fernandes;pt POR;Tottenham;22-137;2004;11;7;605;06.jul;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+128;Enzo Fernández;ar ARG;Manchester City;25-311;2001;9;7;602;06.jul;1;0;1;1;0;0;1;0;0.15;0.00;0.15;0.15;0.15;Matches
+129;Enzo Fernández;ar ARG;Chelsea;25-311;2001;1;0;26;0.3;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+130;Matias Fernandez-Pardo;be BEL;Newcastle;21-294;2005;6;4;320;03.jun;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+131;Zian Flemming;nl NED;Ipswich Town;28-115;1998;9;1;250;02.aug;2;0;2;1;1;1;2;0;0.72;0.00;0.72;0.36;0.36;Matches
+132;Phil Foden;eng ENG;Manchester City;26-180;2000;9;5;433;04.aug;1;2;3;1;0;0;1;1;0.21;0.42;0.62;0.21;0.62;Matches
+133;Malick Fofana;be BEL;Sunderland;21-238;2005;5;0;136;01.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+134;Wesley Fofana;fr FRA;Chelsea;25-342;2000;7;7;582;06.mai;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+135;Jeremie Frimpong;nl NED;Liverpool;25-349;2000;6;2;214;02.apr;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+136;Darnell Furlong;eng ENG;Ipswich Town;31-024;1995;2;1;108;01.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+137;Cody Gakpo;nl NED;Liverpool;27-201;1999;8;7;602;06.jul;1;3;4;1;0;0;0;0;0.15;0.45;0.60;0.15;0.60;Matches
+138;Conor Gallagher;eng ENG;Tottenham;26-291;2000;9;4;411;04.jun;1;0;1;1;0;0;3;0;0.22;0.00;0.22;0.22;0.22;Matches
+139;Ben Gannon-Doak;sct SCO;Bournemouth;21-013;2005;8;0;92;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+140;Gonzalo García;es ESP;Fulham;22-245;2004;11;10;832;09.feb;1;0;1;1;0;0;0;0;0.11;0.00;0.11;0.11;0.11;Matches
+141;Alejandro Garnacho;ar ARG;Aston Villa;22-146;2004;4;0;38;0.4;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+142;James Garner;eng ENG;Everton;25-256;2001;11;10;863;09.jun;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+143;Yann Gboho;ci CIV;Coventry City;25-314;2001;3;3;212;02.apr;1;0;1;1;0;0;0;0;0.42;0.00;0.42;0.42;0.42;Matches
+144;Joe Gelhardt;eng ENG;Hull City;24-204;2002;6;1;131;01.mai;1;0;1;1;0;0;0;0;0.69;0.00;0.69;0.69;0.69;Matches
+145;Tyrique George;eng ENG;Everton;20-293;2006;11;8;684;07.jun;1;0;1;1;0;0;1;0;0.13;0.00;0.13;0.13;0.13;Matches
+146;Morgan Gibbs-White;eng ENG;Nottingham;26-301;2000;10;10;900;10.0;1;3;4;0;1;1;0;0;0.10;0.30;0.40;0.00;0.30;Matches
+147;Ryan Giles;eng ENG;Hull City;26-302;2000;11;8;724;8.0;0;1;1;0;0;0;1;0;0.00;0.12;0.12;0.00;0.12;Matches
+148;João Gomes;br BRA;Aston Villa;25-285;2001;7;5;404;04.mai;0;1;1;0;0;0;2;1;0.00;0.22;0.22;0.00;0.22;Matches
+149;Diego Gómez;py PAR;Brighton;23-242;2003;11;11;951;10.jun;2;2;4;2;0;0;0;0;0.19;0.19;0.38;0.19;0.38;Matches
+150;Joe Gomez;eng ENG;Liverpool;29-185;1997;4;0;22;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-151;Leon Goretzka;de GER;Aston Villa;31-285;1995;4;2;170;01.sep;1;0;1;1;0;0;0;0;0.53;0.00;0.53;0.53;0.53;Matches
-152;Lucas Gourna-Douath;fr FRA;Hull City;23-105;2003;4;2;229;02.mai;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-153;Zavier Gozo;us USA;Crystal Palace;19-241;2007;2;0;30;0.3;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-154;Ryan Gravenberch;nl NED;Liverpool;24-186;2002;7;4;344;03.aug;0;1;1;0;0;0;2;1;0.00;0.26;0.26;0.00;0.26;Matches
-155;Archie Gray;eng ENG;Tottenham;20-251;2006;9;8;713;07.sep;1;0;1;1;0;0;2;0;0.13;0.00;0.13;0.13;0.13;Matches
-156;Jack Grealish;eng ENG;Manchester City;31-069;1995;1;0;9;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-157;Jack Grealish;eng ENG;Everton;31-069;1995;5;3;298;03.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-158;Jacob Greaves;eng ENG;Ipswich Town;26-067;2000;5;5;446;5.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-159;Matt Grimes;eng ENG;Coventry City;31-126;1995;10;8;718;8.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-160;Pascal Groß;de GER;Brighton;35-156;1991;10;10;880;09.aug;4;4;8;2;2;2;4;0;0.41;0.41;0.82;0.20;0.61;Matches
-161;Ilia Gruev;bg BUL;Leeds United;26-196;2000;1;0;1;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-162;Gabriel Gudmundsson;se SWE;Leeds United;27-203;1999;8;8;629;7.0;0;1;1;0;0;0;1;0;0.00;0.14;0.14;0.00;0.14;Matches
-163;Marc Guéhi;eng ENG;Manchester City;26-128;2000;9;9;720;8.0;1;1;2;1;0;0;1;0;0.12;0.12;0.25;0.12;0.25;Matches
-164;Evann Guessand;ci CIV;Crystal Palace;25-140;2001;2;0;56;0.6;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-165;Bruno Guimarães;br BRA;Arsenal;29-002;1997;8;4;389;04.mar;2;0;2;2;0;0;0;0;0.46;0.00;0.46;0.46;0.46;Matches
-166;Malo Gusto;fr FRA;Chelsea;23-183;2003;7;3;309;03.apr;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-167;Joško Gvardiol;hr CRO;Manchester City;24-299;2002;10;8;702;07.aug;1;3;4;1;0;0;2;0;0.13;0.38;0.51;0.13;0.51;Matches
-168;Viktor Gyökeres;se SWE;Arsenal;28-167;1998;7;1;186;02.jan;0;1;1;0;0;0;0;0;0.00;0.48;0.48;0.00;0.48;Matches
-169;Erling Haaland;no NOR;Manchester City;26-120;2000;10;10;889;09.sep;9;0;9;9;0;0;0;0;0.91;0.00;0.91;0.91;0.91;Matches
-170;Hayden Hackney;eng ENG;Everton;24-145;2002;9;1;189;02.jan;0;1;1;0;0;0;0;0;0.00;0.48;0.48;0.00;0.48;Matches
-171;Jaouen Hadjam;dz ALG;Brighton;23-237;2003;3;0;40;0.4;1;0;1;1;0;0;0;0;feb.25;0.00;feb.25;feb.25;feb.25;Matches
-172;Lewis Hall;eng ENG;Newcastle;22-071;2004;10;10;899;10.0;1;1;2;1;0;0;1;0;0.10;0.10;0.20;0.10;0.20;Matches
-173;Gustavo Hamer;nl NED;Coventry City;29-147;1997;6;0;58;0.6;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-174;Taylor Harwood-Bellis;eng ENG;Aston Villa;24-292;2002;1;1;90;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-175;Jorrel Hato;nl NED;Chelsea;20-256;2006;6;6;411;04.jun;0;2;2;0;0;0;0;0;0.00;0.44;0.44;0.00;0.44;Matches
+151;Nicolás González;es ESP;Newcastle;24-325;2002;8;8;557;06.feb;0;1;1;0;0;0;3;0;0.00;0.16;0.16;0.00;0.16;Matches
+152;Leon Goretzka;de GER;Aston Villa;31-291;1995;5;3;242;02.jul;1;0;1;1;0;0;1;0;0.37;0.00;0.37;0.37;0.37;Matches
+153;Lucas Gourna-Douath;fr FRA;Hull City;23-111;2003;5;2;275;03.jan;0;1;1;0;0;0;3;0;0.00;0.33;0.33;0.00;0.33;Matches
+154;Zavier Gozo;us USA;Crystal Palace;19-247;2007;2;0;30;0.3;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+155;Ryan Gravenberch;nl NED;Liverpool;24-192;2002;7;4;344;03.aug;0;1;1;0;0;0;2;1;0.00;0.26;0.26;0.00;0.26;Matches
+156;Archie Gray;eng ENG;Tottenham;20-257;2006;10;8;714;07.sep;1;0;1;1;0;0;2;0;0.13;0.00;0.13;0.13;0.13;Matches
+157;Jack Grealish;eng ENG;Manchester City;31-075;1995;1;0;9;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+158;Jack Grealish;eng ENG;Everton;31-075;1995;6;3;343;03.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+159;Jacob Greaves;eng ENG;Ipswich Town;26-073;2000;6;5;454;5.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+160;Matt Grimes;eng ENG;Coventry City;31-132;1995;11;9;788;08.aug;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+161;Pascal Groß;de GER;Brighton;35-162;1991;11;11;970;10.aug;4;4;8;2;2;2;4;0;0.37;0.37;0.74;0.19;0.56;Matches
+162;Ilia Gruev;bg BUL;Leeds United;26-202;2000;1;0;1;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+163;Gabriel Gudmundsson;se SWE;Leeds United;27-209;1999;9;9;718;8.0;0;1;1;0;0;0;2;0;0.00;0.13;0.13;0.00;0.13;Matches
+164;Marc Guéhi;eng ENG;Manchester City;26-134;2000;10;10;810;9.0;1;1;2;1;0;0;1;0;0.11;0.11;0.22;0.11;0.22;Matches
+165;Evann Guessand;ci CIV;Crystal Palace;25-146;2001;3;0;68;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+166;Bruno Guimarães;br BRA;Arsenal;29-008;1997;9;5;458;05.jan;2;0;2;2;0;0;0;0;0.39;0.00;0.39;0.39;0.39;Matches
+167;Malo Gusto;fr FRA;Chelsea;23-189;2003;8;3;327;03.jun;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+168;Joško Gvardiol;hr CRO;Manchester City;24-305;2002;11;8;715;07.sep;1;3;4;1;0;0;2;0;0.13;0.38;0.50;0.13;0.50;Matches
+169;Viktor Gyökeres;se SWE;Arsenal;28-173;1998;8;1;187;02.jan;0;1;1;0;0;0;1;0;0.00;0.48;0.48;0.00;0.48;Matches
+170;Erling Haaland;no NOR;Manchester City;26-126;2000;11;11;979;10.sep;9;0;9;9;0;0;0;0;0.83;0.00;0.83;0.83;0.83;Matches
+171;Hayden Hackney;eng ENG;Everton;24-151;2002;10;1;211;02.mar;0;1;1;0;0;0;0;0;0.00;0.43;0.43;0.00;0.43;Matches
+172;Jaouen Hadjam;dz ALG;Brighton;23-243;2003;3;0;40;0.4;1;0;1;1;0;0;0;0;feb.25;0.00;feb.25;feb.25;feb.25;Matches
+173;Lewis Hall;eng ENG;Newcastle;22-077;2004;11;11;988;11.0;1;1;2;1;0;0;1;0;0.09;0.09;0.18;0.09;0.18;Matches
+174;Gustavo Hamer;nl NED;Coventry City;29-153;1997;7;0;78;0.9;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+175;Taylor Harwood-Bellis;eng ENG;Aston Villa;24-298;2002;2;2;180;2.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-176;Kai Havertz;de GER;Arsenal;27-160;1999;10;9;732;08.jan;3;0;3;3;0;0;1;0;0.37;0.00;0.37;0.37;0.37;Matches
-177;Ayden Heaven;eng ENG;Manchester Utd;20-057;2006;5;2;225;02.mai;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-178;Jan Paul van Hecke;nl NED;Tottenham;26-163;2000;10;10;900;10.0;2;0;2;2;0;0;2;0;0.20;0.00;0.20;0.20;0.20;Matches
-179;George Hemmings;eng ENG;Aston Villa;19-259;2007;6;4;318;03.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-180;Dean Henderson;eng ENG;Crystal Palace;29-251;1997;5;5;450;5.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-181;Jordan Henderson;eng ENG;Chelsea;36-154;1990;5;5;446;5.0;2;1;3;2;0;0;0;0;0.40;0.20;0.61;0.40;0.61;Matches
-182;Rico Henry;jm JAM;Brentford;29-133;1997;1;0;3;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-183;Lucas Herrington;au AUS;Hull City;19-074;2007;8;3;358;4.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-184;Aaron Hickey;sct SCO;Brentford;24-161;2002;10;3;355;03.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-185;James Hill;eng ENG;Bournemouth;24-312;2002;10;10;900;10.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-186;Piero Hincapié;ec ECU;Arsenal;24-313;2002;5;0;71;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-187;Jack Hinshelwood;eng ENG;Brighton;21-221;2005;5;1;160;01.aug;3;0;3;3;0;0;0;0;jan.69;0.00;jan.69;jan.69;jan.69;Matches
-188;Jens Hjertø-Dahl;no NOR;Hull City;21-018;2005;1;0;9;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-189;Lukáš Horníček;cz CZE;Newcastle;24-128;2002;10;10;900;10.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-190;Callum Hudson-Odoi;eng ENG;Nottingham;26-011;2000;4;0;48;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-191;Will Hughes;eng ENG;Crystal Palace;31-215;1995;4;0;44;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-192;Trai Hume;nir NIR;Sunderland;24-245;2002;9;7;642;07.jan;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-193;Tim Iroegbunam;eng ENG;Hull City;23-141;2003;7;3;359;4.0;1;0;1;1;0;0;1;0;0.25;0.00;0.25;0.25;0.25;Matches
-194;Tim Iroegbunam;eng ENG;Everton;23-141;2003;1;0;5;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-195;Alexander Isak;se SWE;Liverpool;27-058;1999;9;9;746;08.mar;7;0;7;7;0;0;1;0;0.84;0.00;0.84;0.84;0.84;Matches
-196;Wilson Isidor;ht HAI;Sunderland;26-083;2000;8;1;269;3.0;1;0;1;1;0;0;0;0;0.33;0.00;0.33;0.33;0.33;Matches
-197;Alex Iwobi;ng NGA;Fulham;30-199;1996;10;10;821;09.jan;1;0;1;1;0;0;0;0;0.11;0.00;0.11;0.11;0.11;Matches
-198;Nicolas Jackson;sn SEN;Aston Villa;25-151;2001;9;9;722;8.0;6;1;7;6;0;0;2;0;0.75;0.12;0.87;0.75;0.87;Matches
-199;Jérémy Jacquet;fr FRA;Liverpool;21-128;2005;10;10;862;09.jun;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-200;Jair;br BRA;Nottingham;21-256;2005;8;8;714;07.sep;1;0;1;1;0;0;2;0;0.13;0.00;0.13;0.13;0.13;Matches
+176;Jorrel Hato;nl NED;Chelsea;20-262;2006;6;6;411;04.jun;0;2;2;0;0;0;0;0;0.00;0.44;0.44;0.00;0.44;Matches
+177;Kai Havertz;de GER;Arsenal;27-166;1999;11;10;821;09.jan;3;1;4;3;0;0;1;0;0.33;0.11;0.44;0.33;0.44;Matches
+178;Ayden Heaven;eng ENG;Manchester Utd;20-063;2006;5;2;225;02.mai;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+179;Jan Paul van Hecke;nl NED;Tottenham;26-169;2000;11;11;990;11.0;2;0;2;2;0;0;2;0;0.18;0.00;0.18;0.18;0.18;Matches
+180;George Hemmings;eng ENG;Aston Villa;19-265;2007;6;4;318;03.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+181;Dean Henderson;eng ENG;Crystal Palace;29-257;1997;6;6;540;6.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+182;Jordan Henderson;eng ENG;Chelsea;36-160;1990;6;5;515;05.jul;2;1;3;2;0;0;0;0;0.35;0.17;0.52;0.35;0.52;Matches
+183;Rico Henry;jm JAM;Brentford;29-139;1997;1;0;3;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+184;Lucas Herrington;au AUS;Hull City;19-080;2007;8;3;358;4.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+185;Aaron Hickey;sct SCO;Brentford;24-167;2002;10;3;355;03.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+186;James Hill;eng ENG;Bournemouth;24-318;2002;11;11;990;11.0;0;1;1;0;0;0;1;0;0.00;0.09;0.09;0.00;0.09;Matches
+187;Piero Hincapié;ec ECU;Arsenal;24-319;2002;5;0;71;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+188;Jack Hinshelwood;eng ENG;Brighton;21-227;2005;6;1;184;2.0;3;0;3;3;0;0;0;0;jan.47;0.00;jan.47;jan.47;jan.47;Matches
+189;Jens Hjertø-Dahl;no NOR;Hull City;21-024;2005;2;0;32;0.4;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+190;Lukáš Horníček;cz CZE;Newcastle;24-134;2002;11;11;990;11.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+191;Callum Hudson-Odoi;eng ENG;Nottingham;26-017;2000;4;0;48;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+192;Will Hughes;eng ENG;Crystal Palace;31-221;1995;4;0;44;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+193;Trai Hume;nir NIR;Sunderland;24-251;2002;10;8;732;08.jan;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+194;Tim Iroegbunam;eng ENG;Hull City;23-147;2003;8;4;403;04.mai;1;0;1;1;0;0;1;0;0.22;0.00;0.22;0.22;0.22;Matches
+195;Tim Iroegbunam;eng ENG;Everton;23-147;2003;1;0;5;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+196;Alexander Isak;se SWE;Liverpool;27-064;1999;10;10;830;09.feb;7;0;7;7;0;0;1;0;0.76;0.00;0.76;0.76;0.76;Matches
+197;Wilson Isidor;ht HAI;Sunderland;26-089;2000;9;2;345;03.aug;1;0;1;1;0;0;0;0;0.26;0.00;0.26;0.26;0.26;Matches
+198;Alex Iwobi;ng NGA;Fulham;30-205;1996;11;11;890;09.sep;1;0;1;1;0;0;1;0;0.10;0.00;0.10;0.10;0.10;Matches
+199;Nicolas Jackson;sn SEN;Aston Villa;25-157;2001;10;10;794;08.aug;6;1;7;6;0;0;2;0;0.68;0.11;0.79;0.68;0.79;Matches
+200;Jérémy Jacquet;fr FRA;Liverpool;21-134;2005;11;11;952;10.jun;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-201;Daniel James;wls WAL;Leeds United;29-008;1997;4;1;118;01.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-202;Reece James;eng ENG;Chelsea;26-345;1999;4;3;293;03.mar;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-203;Vitaly Janelt;de GER;Brentford;28-192;1998;9;9;809;9.0;2;0;2;2;0;0;6;1;0.22;0.00;0.22;0.22;0.22;Matches
-204;Mahdi Jazuli;eng ENG;Chelsea;16-316;2010;1;0;4;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-205;Daniel Jebbison;ca CAN;Bournemouth;23-097;2003;3;0;34;0.4;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-206;Mathias Jensen;dk DEN;Brentford;30-321;1996;6;4;318;03.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-207;Igor Jesus;br BRA;Nottingham;25-266;2001;6;2;263;02.sep;1;0;1;1;0;0;2;0;0.34;0.00;0.34;0.34;0.34;Matches
-208;João Pedro;br BRA;Chelsea;25-053;2001;6;6;520;05.aug;5;3;8;5;0;0;1;0;0.87;0.52;jan.38;0.87;jan.38;Matches
-209;Joelinton;br BRA;Newcastle;30-096;1996;4;3;279;03.jan;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-210;Brennan Johnson;wls WAL;Everton;25-179;2001;10;5;411;04.jun;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-211;Eli Junior Kroupi;fr FRA;Bournemouth;20-148;2006;3;0;50;0.6;0;1;1;0;0;0;0;0;0.00;jan.80;jan.80;0.00;jan.80;Matches
-212;James Justin;eng ENG;Leeds United;28-268;1998;10;10;881;09.aug;1;0;1;1;0;0;1;0;0.10;0.00;0.10;0.10;0.10;Matches
-213;Ferdi Kadioglu;tr TUR;Brighton;27-042;1999;7;7;517;05.jul;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-214;Arnaud Kalimuendo;fr FRA;Nottingham;24-302;2002;4;0;52;0.6;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-215;Daichi Kamada;jp JPN;Crystal Palace;30-105;1996;10;10;877;09.jul;1;3;4;1;0;0;2;0;0.10;0.31;0.41;0.10;0.41;Matches
-216;Boubacar Kamara;fr FRA;Aston Villa;26-360;1999;10;10;881;09.aug;0;1;1;0;0;0;0;0;0.00;0.10;0.10;0.00;0.10;Matches
-217;Michael Kayode;it ITA;Brentford;22-131;2004;10;9;745;08.mar;1;0;1;1;0;0;2;0;0.12;0.00;0.12;0.12;0.12;Matches
-218;Michael Keane;eng ENG;Everton;33-311;1993;3;1;101;01.jan;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-219;Caoimhín Kelleher;ie IRL;Brentford;27-360;1998;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-220;Milos Kerkez;hu HUN;Liverpool;23-011;2003;10;9;822;09.jan;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
-221;Kaine Kesler-Hayden;eng ENG;Coventry City;24-026;2002;1;0;4;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-222;Kevin;br BRA;Fulham;23-318;2003;5;0;80;0.9;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-223;Anan Khalaili;il ISR;Crystal Palace;22-076;2004;10;7;685;07.jun;1;0;1;1;0;0;2;0;0.13;0.00;0.13;0.13;0.13;Matches
-224;Abdukodir Khusanov;uz UZB;Manchester City;22-262;2004;7;6;552;06.jan;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-225;Joshua King;eng ENG;Fulham;19-319;2007;10;10;806;9.0;2;1;3;2;0;0;3;0;0.22;0.11;0.33;0.22;0.33;Matches
+201;Jair;br BRA;Nottingham;21-262;2005;9;9;804;08.sep;1;0;1;1;0;0;2;0;0.11;0.00;0.11;0.11;0.11;Matches
+202;Daniel James;wls WAL;Leeds United;29-014;1997;4;1;118;01.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+203;Reece James;eng ENG;Chelsea;26-351;1999;4;3;293;03.mar;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+204;Vitaly Janelt;de GER;Brentford;28-198;1998;10;10;890;09.sep;3;0;3;3;0;0;6;1;0.30;0.00;0.30;0.30;0.30;Matches
+205;Mahdi Jazuli;eng ENG;Chelsea;16-322;2010;1;0;4;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+206;Daniel Jebbison;ca CAN;Bournemouth;23-103;2003;3;0;34;0.4;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+207;Mathias Jensen;dk DEN;Brentford;30-327;1996;7;4;335;03.jul;0;1;1;0;0;0;0;0;0.00;0.27;0.27;0.00;0.27;Matches
+208;Igor Jesus;br BRA;Nottingham;25-272;2001;7;2;308;03.apr;1;0;1;1;0;0;2;0;0.29;0.00;0.29;0.29;0.29;Matches
+209;João Pedro;br BRA;Chelsea;25-059;2001;6;6;520;05.aug;5;3;8;5;0;0;1;0;0.87;0.52;jan.38;0.87;jan.38;Matches
+210;Joelinton;br BRA;Newcastle;30-102;1996;4;3;279;03.jan;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+211;Brennan Johnson;wls WAL;Everton;25-185;2001;11;5;433;04.aug;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+212;Eli Junior Kroupi;fr FRA;Bournemouth;20-154;2006;4;0;72;0.8;0;1;1;0;0;0;0;0;0.00;jan.25;jan.25;0.00;jan.25;Matches
+213;James Justin;eng ENG;Leeds United;28-274;1998;11;11;971;10.aug;1;0;1;1;0;0;1;0;0.09;0.00;0.09;0.09;0.09;Matches
+214;Ferdi Kadioglu;tr TUR;Brighton;27-048;1999;8;7;528;05.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+215;Arnaud Kalimuendo;fr FRA;Nottingham;24-308;2002;4;0;52;0.6;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+216;Daichi Kamada;jp JPN;Crystal Palace;30-111;1996;11;11;967;10.jul;1;3;4;1;0;0;2;0;0.09;0.28;0.37;0.09;0.37;Matches
+217;Boubacar Kamara;fr FRA;Aston Villa;27-001;1999;11;11;971;10.aug;0;1;1;0;0;0;0;0;0.00;0.09;0.09;0.00;0.09;Matches
+218;Michael Kayode;it ITA;Brentford;22-137;2004;11;10;835;09.mar;1;0;1;1;0;0;2;0;0.11;0.00;0.11;0.11;0.11;Matches
+219;Michael Keane;eng ENG;Everton;33-317;1993;4;1;123;01.apr;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+220;Caoimhín Kelleher;ie IRL;Brentford;28-001;1998;11;11;990;11.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+221;Milos Kerkez;hu HUN;Liverpool;23-017;2003;11;10;912;10.jan;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+222;Kaine Kesler-Hayden;eng ENG;Coventry City;24-032;2002;1;0;4;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+223;Kevin;br BRA;Fulham;23-324;2003;5;0;80;0.9;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+224;Anan Khalaili;il ISR;Crystal Palace;22-082;2004;11;8;757;08.apr;1;0;1;1;0;0;2;0;0.12;0.00;0.12;0.12;0.12;Matches
+225;Abdukodir Khusanov;uz UZB;Manchester City;22-268;2004;8;7;642;07.jan;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-226;Antonín Kinský;cz CZE;Tottenham;23-250;2003;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-227;Justin Kluivert;nl NED;Bournemouth;27-197;1999;8;7;519;05.aug;1;2;3;1;0;0;1;0;0.17;0.35;0.52;0.17;0.52;Matches
-228;Ezri Konsa;eng ENG;Arsenal;29-026;1997;9;8;732;08.jan;1;0;1;1;0;0;0;0;0.12;0.00;0.12;0.12;0.12;Matches
-229;Charalampos Kostoulas;gr GRE;Brighton;19-172;2007;10;9;725;08.jan;3;2;5;3;0;0;1;0;0.37;0.25;0.62;0.37;0.62;Matches
-230;Lewis Koumas;wls WAL;Liverpool;21-060;2005;8;1;135;01.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-231;Mateo Kovačić;hr CRO;Manchester City;32-196;1994;3;1;93;1.0;0;1;1;0;0;0;0;0;0.00;0.97;0.97;0.00;0.97;Matches
-232;Mohammed Kudus;gh GHA;Tottenham;26-108;2000;9;5;537;6.0;0;3;3;0;0;0;0;0;0.00;0.50;0.50;0.00;0.50;Matches
-233;Dejan Kulusevski;se SWE;Tottenham;26-207;2000;4;0;46;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-234;Shea Lacey;eng ENG;Manchester Utd;19-218;2007;3;0;49;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-235;Maxence Lacroix;fr FRA;Chelsea;26-226;2000;8;7;635;07.jan;0;1;1;0;0;0;1;0;0.00;0.14;0.14;0.00;0.14;Matches
-236;Senne Lammens;be BEL;Manchester Utd;24-134;2002;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-237;Hugo Larsson;se SWE;Fulham;22-144;2004;6;1;110;01.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-238;Joël Latibeaudière;jm JAM;Coventry City;26-316;2000;1;0;1;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-239;Roméo Lavia;be BEL;Chelsea;22-316;2004;8;6;458;05.jan;1;1;2;1;0;0;1;0;0.20;0.20;0.39;0.20;0.39;Matches
-240;Enzo Le Fée;fr FRA;Sunderland;26-288;2000;10;10;863;09.jun;3;1;4;0;3;4;0;0;0.31;0.10;0.42;0.00;0.10;Matches
-241;Bernd Leno;de GER;Fulham;34-259;1992;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-242;Jefferson Lerma;co COL;Crystal Palace;32-024;1994;6;2;254;02.aug;1;0;1;1;0;0;3;0;0.35;0.00;0.35;0.35;0.35;Matches
-243;Rico Lewis;eng ENG;Manchester City;21-362;2004;2;1;101;01.jan;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-244;Keane Lewis-Potter;eng ENG;Brentford;25-269;2001;10;10;773;08.jun;2;1;3;2;0;0;0;0;0.23;0.12;0.35;0.23;0.35;Matches
-245;Myles Lewis-Skelly;eng ENG;Arsenal;20-053;2006;7;6;429;04.aug;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-246;Victor Lindelöf;se SWE;Aston Villa;32-124;1994;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-247;Tino Livramento;eng ENG;Newcastle;24-006;2002;2;0;34;0.4;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-248;Sean Longstaff;eng ENG;Leeds United;29-019;1997;6;1;139;01.mai;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-249;Florentino Luís;pt POR;Ipswich Town;27-091;1999;7;5;402;04.mai;1;0;1;1;0;0;0;0;0.22;0.00;0.22;0.22;0.22;Matches
-250;Saša Lukić;rs SRB;Ipswich Town;30-097;1996;6;6;490;05.apr;0;1;1;0;0;0;2;0;0.00;0.18;0.18;0.00;0.18;Matches
+226;Joshua King;eng ENG;Fulham;19-325;2007;11;11;875;09.jul;2;1;3;2;0;0;3;0;0.21;0.10;0.31;0.21;0.31;Matches
+227;Antonín Kinský;cz CZE;Tottenham;23-256;2003;11;11;990;11.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+228;Justin Kluivert;nl NED;Bournemouth;27-203;1999;9;8;587;06.mai;2;2;4;2;0;0;1;0;0.31;0.31;0.61;0.31;0.61;Matches
+229;Ezri Konsa;eng ENG;Arsenal;29-032;1997;10;9;822;09.jan;1;0;1;1;0;0;0;0;0.11;0.00;0.11;0.11;0.11;Matches
+230;Charalampos Kostoulas;gr GRE;Brighton;19-178;2007;11;9;749;08.mar;3;2;5;3;0;0;1;0;0.36;0.24;0.60;0.36;0.60;Matches
+231;Lewis Koumas;wls WAL;Liverpool;21-066;2005;9;1;141;01.jun;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+232;Mateo Kovačić;hr CRO;Manchester City;32-202;1994;3;1;93;1.0;0;1;1;0;0;0;0;0;0.00;0.97;0.97;0.00;0.97;Matches
+233;Mohammed Kudus;gh GHA;Tottenham;26-114;2000;10;6;627;7.0;0;3;3;0;0;0;1;0;0.00;0.43;0.43;0.00;0.43;Matches
+234;Dejan Kulusevski;se SWE;Tottenham;26-213;2000;4;0;46;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+235;Shea Lacey;eng ENG;Manchester Utd;19-224;2007;3;0;49;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+236;Maxence Lacroix;fr FRA;Chelsea;26-232;2000;8;7;635;07.jan;0;1;1;0;0;0;1;0;0.00;0.14;0.14;0.00;0.14;Matches
+237;Senne Lammens;be BEL;Manchester Utd;24-140;2002;11;11;990;11.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+238;Hugo Larsson;se SWE;Fulham;22-150;2004;7;1;131;01.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+239;Joël Latibeaudière;jm JAM;Coventry City;26-322;2000;1;0;1;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+240;Roméo Lavia;be BEL;Chelsea;22-322;2004;9;7;548;06.jan;1;1;2;1;0;0;2;0;0.16;0.16;0.33;0.16;0.33;Matches
+241;Enzo Le Fée;fr FRA;Sunderland;26-294;2000;11;11;953;10.jun;3;1;4;0;3;4;0;0;0.28;0.09;0.38;0.00;0.09;Matches
+242;Bernd Leno;de GER;Fulham;34-265;1992;11;11;990;11.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+243;Jefferson Lerma;co COL;Crystal Palace;32-030;1994;7;2;272;3.0;1;0;1;1;0;0;3;0;0.33;0.00;0.33;0.33;0.33;Matches
+244;Rico Lewis;eng ENG;Manchester City;22-003;2004;2;1;101;01.jan;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+245;Keane Lewis-Potter;eng ENG;Brentford;25-275;2001;11;11;846;09.apr;4;1;5;4;0;0;0;0;0.43;0.11;0.53;0.43;0.53;Matches
+246;Myles Lewis-Skelly;eng ENG;Arsenal;20-059;2006;8;6;450;5.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+247;Matthijs de Ligt;nl NED;Manchester Utd;27-104;1999;1;1;90;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+248;Victor Lindelöf;se SWE;Aston Villa;32-130;1994;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+249;Tino Livramento;eng ENG;Newcastle;24-012;2002;3;0;79;0.9;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+250;Sean Longstaff;eng ENG;Leeds United;29-025;1997;7;2;228;02.mai;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-251;Ian Maatsen;nl NED;Aston Villa;24-253;2002;7;7;605;06.jul;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-252;Alexis Mac Allister;ar ARG;Liverpool;27-329;1998;10;8;758;08.apr;1;0;1;1;0;0;4;0;0.12;0.00;0.12;0.12;0.12;Matches
-253;James Maddison;eng ENG;Tottenham;29-360;1996;6;2;197;02.feb;1;0;1;1;0;0;0;0;0.46;0.00;0.46;0.46;0.46;Matches
-254;Brian Madjo;lu LUX;Aston Villa;17-310;2009;2;0;14;0.2;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-255;Noni Madueke;eng ENG;Arsenal;24-253;2002;7;4;429;04.aug;1;0;1;1;0;0;2;0;0.21;0.00;0.21;0.21;0.21;Matches
-256;Daizen Maeda;jp JPN;Ipswich Town;29-029;1997;10;6;514;05.jul;1;0;1;1;0;0;0;0;0.18;0.00;0.18;0.18;0.18;Matches
-257;Gabriel Magalhães;br BRA;Arsenal;28-334;1997;10;10;900;10.0;1;0;1;1;0;0;2;0;0.10;0.00;0.10;0.10;0.10;Matches
-258;Harry Maguire;eng ENG;Manchester Utd;33-258;1993;10;10;855;09.mai;0;0;0;0;0;0;4;0;0.00;0.00;0.00;0.00;0.00;Matches
-259;Kobbie Mainoo;eng ENG;Manchester Utd;21-213;2005;8;6;568;06.mar;0;1;1;0;0;0;1;0;0.00;0.16;0.16;0.00;0.16;Matches
-260;Ainsley Maitland-Niles;eng ENG;Everton;29-081;1997;5;4;308;03.apr;1;1;2;1;0;0;0;0;0.29;0.29;0.58;0.29;0.58;Matches
-261;Reinildo Mandava;mz MOZ;Sunderland;32-301;1994;9;9;791;08.aug;0;0;0;0;0;0;3;1;0.00;0.00;0.00;0.00;0.00;Matches
-262;Johan Manzambi;ch SUI;Aston Villa;21-035;2005;7;6;462;05.jan;2;3;5;2;0;0;1;0;0.39;0.58;0.97;0.39;0.97;Matches
-263;Omar Marmoush;eg EGY;Tottenham;27-284;1999;9;8;654;07.mar;1;0;1;1;0;0;0;0;0.14;0.00;0.14;0.14;0.14;Matches
-264;Emiliano Martínez;ar ARG;Chelsea;34-077;1992;6;6;524;05.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-265;Lisandro Martínez;ar ARG;Manchester Utd;28-304;1998;8;7;583;06.mai;0;0;0;0;0;0;3;1;0.00;0.00;0.00;0.00;0.00;Matches
-266;Ephron Mason-Clark;jm JAM;Coventry City;27-085;1999;7;5;329;03.jul;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-267;Jean-Philippe Mateta;fr FRA;Crystal Palace;29-143;1997;4;3;165;01.aug;0;0;0;0;0;0;0;1;0.00;0.00;0.00;0.00;0.00;Matches
-268;Jean Mattéo Bahoya;fr FRA;Leeds United;21-195;2005;3;0;13;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-269;Azor Matusiwa;nl NED;Ipswich Town;28-204;1998;3;0;46;0.5;0;1;1;0;0;0;0;0;0.00;jan.96;jan.96;0.00;jan.96;Matches
-270;Noussair Mazraoui;ma MAR;Manchester Utd;29-004;1997;5;2;233;02.jun;0;1;1;0;0;0;0;0;0.00;0.39;0.39;0.00;0.39;Matches
-271;Ibrahim Mbaye;sn SEN;Aston Villa;18-298;2008;7;0;151;01.jul;0;1;1;0;0;0;0;0;0.00;0.60;0.60;0.00;0.60;Matches
-272;Bryan Mbeumo;cm CMR;Manchester Utd;27-103;1999;10;10;892;09.sep;4;0;4;4;0;0;2;0;0.40;0.00;0.40;0.40;0.40;Matches
-273;Ryan Mcaidoo;eng ENG;Manchester City;18-147;2008;3;0;35;0.4;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-274;James Mcatee;eng ENG;Nottingham;24-031;2002;10;10;833;09.mar;0;0;0;0;0;0;4;0;0.00;0.00;0.00;0.00;0.00;Matches
-275;Kasey McAteer;ie IRL;Ipswich Town;24-361;2001;3;0;45;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+251;Florentino Luís;pt POR;Ipswich Town;27-097;1999;8;5;437;04.sep;1;0;1;1;0;0;0;0;0.21;0.00;0.21;0.21;0.21;Matches
+252;Saša Lukić;rs SRB;Ipswich Town;30-103;1996;7;7;580;06.apr;0;1;1;0;0;0;2;0;0.00;0.16;0.16;0.00;0.16;Matches
+253;Ian Maatsen;nl NED;Aston Villa;24-259;2002;8;8;695;07.jul;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+254;Alexis Mac Allister;ar ARG;Liverpool;27-335;1998;11;9;829;09.feb;1;0;1;1;0;0;4;0;0.11;0.00;0.11;0.11;0.11;Matches
+255;James Maddison;eng ENG;Tottenham;30-001;1996;7;3;260;02.sep;1;0;1;1;0;0;1;0;0.35;0.00;0.35;0.35;0.35;Matches
+256;Brian Madjo;lu LUX;Aston Villa;17-316;2009;3;0;32;0.4;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+257;Noni Madueke;eng ENG;Arsenal;24-259;2002;8;5;519;05.aug;2;0;2;2;0;0;3;0;0.35;0.00;0.35;0.35;0.35;Matches
+258;Daizen Maeda;jp JPN;Ipswich Town;29-035;1997;11;7;569;06.mar;1;0;1;1;0;0;0;0;0.16;0.00;0.16;0.16;0.16;Matches
+259;Gabriel Magalhães;br BRA;Arsenal;28-340;1997;11;11;990;11.0;1;0;1;1;0;0;2;0;0.09;0.00;0.09;0.09;0.09;Matches
+260;Harry Maguire;eng ENG;Manchester Utd;33-264;1993;11;10;924;10.mar;0;0;0;0;0;0;4;0;0.00;0.00;0.00;0.00;0.00;Matches
+261;Kobbie Mainoo;eng ENG;Manchester Utd;21-219;2005;9;7;654;07.mar;0;1;1;0;0;0;1;0;0.00;0.14;0.14;0.00;0.14;Matches
+262;Ainsley Maitland-Niles;eng ENG;Everton;29-087;1997;5;4;308;03.apr;1;1;2;1;0;0;0;0;0.29;0.29;0.58;0.29;0.58;Matches
+263;Reinildo Mandava;mz MOZ;Sunderland;32-307;1994;10;10;881;09.aug;0;0;0;0;0;0;3;1;0.00;0.00;0.00;0.00;0.00;Matches
+264;Johan Manzambi;ch SUI;Aston Villa;21-041;2005;8;7;521;05.aug;2;3;5;2;0;0;1;0;0.35;0.52;0.86;0.35;0.86;Matches
+265;Omar Marmoush;eg EGY;Tottenham;27-290;1999;10;8;681;07.jun;1;0;1;1;0;0;0;0;0.13;0.00;0.13;0.13;0.13;Matches
+266;Emiliano Martínez;ar ARG;Chelsea;34-083;1992;7;7;614;06.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+267;Lisandro Martínez;ar ARG;Manchester Utd;28-310;1998;9;8;673;07.mai;0;0;0;0;0;0;3;1;0.00;0.00;0.00;0.00;0.00;Matches
+268;Ephron Mason-Clark;jm JAM;Coventry City;27-091;1999;7;5;329;03.jul;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+269;Jean-Philippe Mateta;fr FRA;Crystal Palace;29-149;1997;4;3;165;01.aug;0;0;0;0;0;0;0;1;0.00;0.00;0.00;0.00;0.00;Matches
+270;Jean Mattéo Bahoya;fr FRA;Leeds United;21-201;2005;3;0;13;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+271;Azor Matusiwa;nl NED;Ipswich Town;28-210;1998;3;0;46;0.5;0;1;1;0;0;0;0;0;0.00;jan.96;jan.96;0.00;jan.96;Matches
+272;Noussair Mazraoui;ma MAR;Manchester Utd;29-010;1997;6;2;259;02.sep;0;1;1;0;0;0;0;0;0.00;0.35;0.35;0.00;0.35;Matches
+273;Ibrahim Mbaye;sn SEN;Aston Villa;18-304;2008;8;0;182;2.0;0;1;1;0;0;0;0;0;0.00;0.49;0.49;0.00;0.49;Matches
+274;Bryan Mbeumo;cm CMR;Manchester Utd;27-109;1999;11;11;913;10.jan;4;0;4;4;0;0;2;0;0.39;0.00;0.39;0.39;0.39;Matches
+275;Ryan Mcaidoo;eng ENG;Manchester City;18-153;2008;3;0;35;0.4;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-276;Oliver McBurnie;sct SCO;Hull City;30-167;1996;10;10;886;09.aug;2;2;4;1;1;1;4;0;0.20;0.20;0.41;0.10;0.30;Matches
-277;John McGinn;sct SCO;Aston Villa;32-031;1994;10;9;790;08.aug;2;4;6;1;1;2;2;0;0.23;0.46;0.68;0.11;0.57;Matches
-278;Paddy McNair;nir NIR;Hull City;31-205;1995;1;0;27;0.3;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-279;Dwight McNeil;eng ENG;Crystal Palace;26-361;1999;7;3;272;3.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-280;Nobel Mendy;sn SEN;Hull City;22-076;2004;7;7;519;05.aug;1;0;1;1;0;0;1;0;0.17;0.00;0.17;0.17;0.17;Matches
-281;Mikel Merino;es ESP;Arsenal;30-149;1996;10;1;209;02.mar;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-282;Dayann Methalie;fr FRA;Sunderland;20-276;2006;2;1;108;01.feb;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-283;Thomas Meunier;be BEL;Sunderland;35-067;1991;8;7;535;05.sep;0;1;1;0;0;0;1;0;0.00;0.17;0.17;0.00;0.17;Matches
-284;Stephen Mfuni;eng ENG;Coventry City;18-279;2008;5;3;309;03.apr;1;0;1;1;0;0;0;0;0.29;0.00;0.29;0.29;0.29;Matches
-285;Nikola Milenković;rs SRB;Nottingham;29-037;1997;6;6;540;6.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-286;Lewis Miley;eng ENG;Newcastle;20-201;2006;8;7;574;06.apr;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-287;Liam Millar;ca CAN;Hull City;27-052;1999;2;0;52;0.6;1;0;1;1;0;0;1;0;jan.73;0.00;jan.73;jan.73;jan.73;Matches
-288;Tyrone Mings;eng ENG;Aston Villa;33-250;1993;6;4;443;04.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-289;Óscar Mingueza;es ESP;Crystal Palace;27-189;1999;4;2;163;01.aug;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-290;Yankuba Minteh;gm GAM;Brighton;22-119;2004;1;0;9;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-291;Tyrick Mitchell;eng ENG;Crystal Palace;27-078;1999;10;10;869;09.jul;2;0;2;2;0;0;0;0;0.21;0.00;0.21;0.21;0.21;Matches
-292;Mikey Moore;eng ENG;Tottenham;19-099;2007;2;1;90;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-293;Hidemasa Morita;jp JPN;Hull City;31-192;1995;5;1;110;01.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-294;Cristhian Mosquera;es ESP;Arsenal;22-144;2004;2;2;168;01.sep;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-295;Mason Mount;eng ENG;Manchester Utd;27-312;1999;5;1;168;01.sep;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-296;Christos Mouzakitis;gr GRE;Hull City;19-328;2006;1;0;16;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-297;Mykhailo Mudryk;ua UKR;Tottenham;25-317;2001;1;0;17;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-298;Tarik Muharemovic;ba BIH;Leeds United;23-263;2003;10;10;900;10.0;0;2;2;0;0;0;1;0;0.00;0.20;0.20;0.00;0.20;Matches
-299;Nordi Mukiele;fr FRA;Sunderland;29-017;1997;8;8;681;07.jun;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-300;Romaine Mundle;eng ENG;Sunderland;23-208;2003;1;0;1;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+276;James Mcatee;eng ENG;Nottingham;24-037;2002;11;11;904;10.0;0;0;0;0;0;0;4;0;0.00;0.00;0.00;0.00;0.00;Matches
+277;Kasey McAteer;ie IRL;Ipswich Town;25-002;2001;3;0;45;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+278;Oliver McBurnie;sct SCO;Hull City;30-173;1996;11;11;976;10.aug;4;2;6;3;1;1;4;0;0.37;0.18;0.55;0.28;0.46;Matches
+279;John McGinn;sct SCO;Aston Villa;32-037;1994;11;9;821;09.jan;2;4;6;1;1;2;2;0;0.22;0.44;0.66;0.11;0.55;Matches
+280;Paddy McNair;nir NIR;Hull City;31-211;1995;1;0;27;0.3;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+281;Dwight McNeil;eng ENG;Crystal Palace;27-002;1999;8;4;360;4.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+282;Nobel Mendy;sn SEN;Hull City;22-082;2004;8;8;609;06.aug;1;0;1;1;0;0;2;0;0.15;0.00;0.15;0.15;0.15;Matches
+283;Mikel Merino;es ESP;Arsenal;30-155;1996;11;1;210;02.mar;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+284;Dayann Methalie;fr FRA;Sunderland;20-282;2006;2;1;108;01.feb;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+285;Thomas Meunier;be BEL;Sunderland;35-073;1991;9;8;625;06.sep;0;1;1;0;0;0;1;0;0.00;0.14;0.14;0.00;0.14;Matches
+286;Stephen Mfuni;eng ENG;Coventry City;18-285;2008;6;4;399;04.apr;1;0;1;1;0;0;0;0;0.23;0.00;0.23;0.23;0.23;Matches
+287;Nikola Milenković;rs SRB;Nottingham;29-043;1997;7;7;630;7.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+288;Lewis Miley;eng ENG;Newcastle;20-207;2006;9;8;664;07.apr;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+289;Liam Millar;ca CAN;Hull City;27-058;1999;2;0;52;0.6;1;0;1;1;0;0;1;0;jan.73;0.00;jan.73;jan.73;jan.73;Matches
+290;Tyrone Mings;eng ENG;Aston Villa;33-256;1993;6;4;443;04.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+291;Óscar Mingueza;es ESP;Crystal Palace;27-195;1999;4;2;163;01.aug;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+292;Yankuba Minteh;gm GAM;Brighton;22-125;2004;2;0;33;0.4;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+293;Tyrick Mitchell;eng ENG;Crystal Palace;27-084;1999;11;11;959;10.jul;2;0;2;2;0;0;0;0;0.19;0.00;0.19;0.19;0.19;Matches
+294;Mikey Moore;eng ENG;Tottenham;19-105;2007;2;1;90;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+295;Hidemasa Morita;jp JPN;Hull City;31-198;1995;5;1;110;01.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+296;Cristhian Mosquera;es ESP;Arsenal;22-150;2004;2;2;168;01.sep;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+297;Mason Mount;eng ENG;Manchester Utd;27-318;1999;6;1;194;02.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+298;Christos Mouzakitis;gr GRE;Hull City;19-334;2006;1;0;16;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+299;Mykhailo Mudryk;ua UKR;Tottenham;25-323;2001;1;0;17;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+300;Tarik Muharemovic;ba BIH;Leeds United;23-269;2003;11;11;990;11.0;0;2;2;0;0;0;1;0;0.00;0.18;0.18;0.00;0.18;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-301;Rodrigo Muniz;br BRA;Fulham;25-198;2001;8;0;104;01.feb;1;0;1;1;0;0;1;0;0.87;0.00;0.87;0.87;0.87;Matches
-302;Daniel Muñoz;co COL;Nottingham;30-176;1996;8;6;583;06.mai;0;1;1;0;0;0;1;0;0.00;0.15;0.15;0.00;0.15;Matches
-303;Daniel Muñoz;co COL;Crystal Palace;30-176;1996;1;1;54;0.6;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-304;Víctor Muñoz;es ESP;Liverpool;23-128;2003;9;5;459;05.jan;2;0;2;2;0;0;2;0;0.39;0.00;0.39;0.39;0.39;Matches
-305;Murillo;br BRA;Nottingham;24-137;2002;10;10;898;10.0;0;1;1;0;0;0;3;0;0.00;0.10;0.10;0.00;0.10;Matches
-306;Jacob Murphy;eng ENG;Newcastle;31-267;1995;9;5;438;04.sep;1;1;2;1;0;0;3;0;0.21;0.21;0.41;0.21;0.41;Matches
-307;Vitaliy Mykolenko;ua UKR;Everton;27-173;1999;9;9;793;08.aug;0;1;1;0;0;0;2;0;0.00;0.11;0.11;0.00;0.11;Matches
-308;Iliman Ndiaye;sn SEN;Manchester City;26-257;2000;8;7;586;06.mai;0;2;2;0;0;0;0;0;0.00;0.31;0.31;0.00;0.31;Matches
-309;Iliman Ndiaye;sn SEN;Everton;26-257;2000;2;2;180;2.0;0;1;1;0;0;0;0;0;0.00;0.50;0.50;0.00;0.50;Matches
-310;Dan Ndoye;ch SUI;Nottingham;26-024;2000;10;9;618;06.sep;2;0;2;2;0;0;2;0;0.29;0.00;0.29;0.29;0.29;Matches
-311;Pedro Neto;pt POR;Chelsea;26-254;2000;10;9;739;08.feb;3;1;4;3;0;0;3;0;0.37;0.12;0.49;0.37;0.49;Matches
-312;Luca Netz;de GER;Nottingham;23-187;2003;5;0;63;0.7;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-313;Rio Ngumoha;eng ENG;Liverpool;18-081;2008;8;1;209;02.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-314;Eddie Nketiah;eng ENG;Crystal Palace;27-172;1999;9;3;292;03.feb;1;1;2;0;1;1;0;0;0.31;0.31;0.62;0.00;0.31;Matches
-315;Lukas Nmecha;de GER;Leeds United;27-339;1998;9;1;205;02.mar;0;1;1;0;0;0;0;0;0.00;0.44;0.44;0.00;0.44;Matches
-316;Brooke Norton-Cuffy;eng ENG;Hull City;22-310;2004;6;1;173;01.sep;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-317;Matheus Nunes;pt POR;Manchester City;28-083;1998;7;5;515;05.jul;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-318;Marcelino Núñez;cl CHI;Ipswich Town;26-262;2000;2;2;140;01.jun;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-319;Trey Nyoni;eng ENG;Liverpool;19-141;2007;8;1;230;02.jun;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-320;Christian Nørgaard;dk DEN;Everton;32-253;1994;1;0;6;0.1;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-321;Jake O'Brien;ie IRL;Everton;25-187;2001;6;2;228;02.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-322;Luke O'Nien;eng ENG;Sunderland;31-362;1994;5;4;368;04.jan;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-323;Nico O'Reilly;eng ENG;Manchester City;21-242;2005;8;4;362;4.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-324;Matt O'Riley;dk DEN;Brighton;25-362;2000;2;0;12;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-325;Dara O'Shea;ie IRL;Ipswich Town;27-259;1999;10;10;900;10.0;1;0;1;1;0;0;0;0;0.10;0.00;0.10;0.10;0.10;Matches
+301;Nordi Mukiele;fr FRA;Sunderland;29-023;1997;9;9;771;08.jun;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+302;Romaine Mundle;eng ENG;Sunderland;23-214;2003;1;0;1;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+303;Rodrigo Muniz;br BRA;Fulham;25-204;2001;9;1;186;02.jan;2;0;2;2;0;0;1;0;0.97;0.00;0.97;0.97;0.97;Matches
+304;Daniel Muñoz;co COL;Nottingham;30-182;1996;9;7;664;07.apr;0;1;1;0;0;0;2;0;0.00;0.14;0.14;0.00;0.14;Matches
+305;Daniel Muñoz;co COL;Crystal Palace;30-182;1996;1;1;54;0.6;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+306;Víctor Muñoz;es ESP;Liverpool;23-134;2003;10;5;478;05.mar;3;0;3;3;0;0;2;0;0.56;0.00;0.56;0.56;0.56;Matches
+307;Murillo;br BRA;Nottingham;24-143;2002;11;11;988;11.0;0;1;1;0;0;0;4;0;0.00;0.09;0.09;0.00;0.09;Matches
+308;Jacob Murphy;eng ENG;Newcastle;31-273;1995;10;6;483;05.apr;1;1;2;1;0;0;3;0;0.19;0.19;0.37;0.19;0.37;Matches
+309;Vitaliy Mykolenko;ua UKR;Everton;27-179;1999;10;10;883;09.aug;0;1;1;0;0;0;3;0;0.00;0.10;0.10;0.00;0.10;Matches
+310;Iliman Ndiaye;sn SEN;Manchester City;26-263;2000;9;8;663;07.apr;0;2;2;0;0;0;0;0;0.00;0.27;0.27;0.00;0.27;Matches
+311;Iliman Ndiaye;sn SEN;Everton;26-263;2000;2;2;180;2.0;0;1;1;0;0;0;0;0;0.00;0.50;0.50;0.00;0.50;Matches
+312;Dan Ndoye;ch SUI;Nottingham;26-030;2000;11;10;663;07.apr;2;0;2;2;0;0;2;0;0.27;0.00;0.27;0.27;0.27;Matches
+313;Pedro Neto;pt POR;Chelsea;26-260;2000;11;9;766;08.mai;3;1;4;3;0;0;3;0;0.35;0.12;0.47;0.35;0.47;Matches
+314;Luca Netz;de GER;Nottingham;23-193;2003;6;0;82;0.9;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+315;Rio Ngumoha;eng ENG;Liverpool;18-087;2008;9;2;286;03.feb;1;1;2;1;0;0;0;0;0.31;0.31;0.63;0.31;0.63;Matches
+316;Eddie Nketiah;eng ENG;Crystal Palace;27-178;1999;10;3;304;03.apr;1;1;2;0;1;1;0;0;0.30;0.30;0.59;0.00;0.30;Matches
+317;Lukas Nmecha;de GER;Leeds United;27-345;1998;9;1;205;02.mar;0;1;1;0;0;0;0;0;0.00;0.44;0.44;0.00;0.44;Matches
+318;Brooke Norton-Cuffy;eng ENG;Hull City;22-316;2004;7;1;180;2.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+319;Matheus Nunes;pt POR;Manchester City;28-089;1998;7;5;515;05.jul;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+320;Marcelino Núñez;cl CHI;Ipswich Town;26-268;2000;2;2;140;01.jun;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+321;Trey Nyoni;eng ENG;Liverpool;19-147;2007;9;1;249;02.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+322;Christian Nørgaard;dk DEN;Everton;32-259;1994;2;0;12;0.1;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+323;Jake O'Brien;ie IRL;Everton;25-193;2001;7;3;318;03.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+324;Luke O'Nien;eng ENG;Sunderland;32-003;1994;6;5;458;05.jan;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+325;Nico O'Reilly;eng ENG;Manchester City;21-248;2005;9;5;439;04.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-326;Noah Okafor;ch SUI;Leeds United;26-178;2000;9;6;482;05.apr;2;0;2;2;0;0;1;0;0.37;0.00;0.37;0.37;0.37;Matches
-327;Frank Onyeka;ng NGA;Coventry City;28-321;1998;7;4;382;04.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-328;Ibrahim Osman;gh GHA;Brighton;21-354;2004;3;0;43;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-329;Darío Osorio;cl CHI;Crystal Palace;22-298;2004;4;0;76;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-330;William Osula;dk DEN;Newcastle;23-106;2003;6;4;353;03.sep;1;1;2;1;0;0;1;0;0.25;0.25;0.51;0.25;0.51;Matches
-331;Abdoul Ouattara;ci CIV;Ipswich Town;21-027;2005;10;6;585;06.mai;1;2;3;1;0;0;1;0;0.15;0.31;0.46;0.15;0.46;Matches
-332;Dango Ouattara;bf BFA;Brentford;24-280;2002;10;6;444;04.sep;1;0;1;1;0;0;0;0;0.20;0.00;0.20;0.20;0.20;Matches
-333;César Palacios;es ESP;Fulham;22-007;2004;8;3;281;03.jan;1;0;1;1;0;0;1;0;0.32;0.00;0.32;0.32;0.32;Matches
-334;Exequiel Palacios;ar ARG;Ipswich Town;28-044;1998;9;7;664;07.apr;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-335;Marco Palestra;it ITA;Chelsea;21-260;2005;5;2;180;2.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-336;Cole Palmer;eng ENG;Chelsea;24-196;2002;10;10;877;09.jul;3;3;6;2;1;1;4;1;0.31;0.31;0.62;0.21;0.51;Matches
-337;Mike Penders;be BEL;Chelsea;21-110;2005;4;3;286;03.feb;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-338;Đorđe Petrović;rs SRB;Bournemouth;27-041;1999;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-339;Jaden Philogene Bidace;eng ENG;Ipswich Town;24-283;2002;6;4;296;03.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-340;Jordan Pickford;eng ENG;Everton;32-256;1994;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-341;Ethan Pinnock;jm JAM;Coventry City;33-173;1993;9;8;733;08.jan;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-342;Yéremy Pino;es ESP;Crystal Palace;24-029;2002;10;9;685;07.jun;1;0;1;1;0;0;4;0;0.13;0.00;0.13;0.13;0.13;Matches
-343;Pedro Porro;es ESP;Tottenham;27-066;1999;6;4;333;03.jul;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-344;Geovany Quenda;pt POR;Chelsea;19-202;2007;6;1;114;01.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-345;Jacob Ramsey;eng ENG;Newcastle;25-174;2001;5;0;101;01.jan;1;0;1;1;0;0;3;1;0.89;0.00;0.89;0.89;0.89;Matches
-346;Marcus Rashford;eng ENG;Manchester Utd;29-018;1997;6;4;352;03.sep;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-347;David Raya;es ESP;Arsenal;31-064;1995;10;10;900;10.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-348;Rayan;br BRA;Bournemouth;20-107;2006;10;10;873;09.jul;1;0;1;1;0;0;0;0;0.10;0.00;0.10;0.10;0.10;Matches
-349;Vitor Reis;br BRA;Manchester City;20-310;2006;1;0;2;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-350;Chadi Riad;ma MAR;Crystal Palace;23-154;2003;1;1;71;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+326;Matt O'Riley;dk DEN;Brighton;26-003;2000;2;0;12;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+327;Dara O'Shea;ie IRL;Ipswich Town;27-265;1999;11;11;990;11.0;1;0;1;1;0;0;0;0;0.09;0.00;0.09;0.09;0.09;Matches
+328;Noah Okafor;ch SUI;Leeds United;26-184;2000;10;7;554;06.feb;4;0;4;4;0;0;1;0;0.65;0.00;0.65;0.65;0.65;Matches
+329;Frank Onyeka;ng NGA;Coventry City;28-327;1998;8;4;402;04.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+330;Ibrahim Osman;gh GHA;Brighton;21-360;2004;4;0;44;0.5;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+331;Darío Osorio;cl CHI;Crystal Palace;22-304;2004;5;0;78;0.9;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+332;William Osula;dk DEN;Newcastle;23-112;2003;7;5;443;04.sep;1;2;3;1;0;0;1;0;0.20;0.41;0.61;0.20;0.61;Matches
+333;Abdoul Ouattara;ci CIV;Ipswich Town;21-033;2005;11;7;640;07.jan;1;2;3;1;0;0;1;0;0.14;0.28;0.42;0.14;0.42;Matches
+334;Dango Ouattara;bf BFA;Brentford;24-286;2002;11;7;509;05.jul;1;0;1;1;0;0;0;0;0.18;0.00;0.18;0.18;0.18;Matches
+335;César Palacios;es ESP;Fulham;22-013;2004;9;3;289;03.feb;1;0;1;1;0;0;1;0;0.31;0.00;0.31;0.31;0.31;Matches
+336;Exequiel Palacios;ar ARG;Ipswich Town;28-050;1998;10;8;719;8.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+337;Marco Palestra;it ITA;Chelsea;21-266;2005;5;2;180;2.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+338;Cole Palmer;eng ENG;Chelsea;24-202;2002;11;11;967;10.jul;3;3;6;2;1;1;4;1;0.28;0.28;0.56;0.19;0.47;Matches
+339;Mike Penders;be BEL;Chelsea;21-116;2005;4;3;286;03.feb;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+340;Đorđe Petrović;rs SRB;Bournemouth;27-047;1999;11;11;990;11.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+341;Jaden Philogene Bidace;eng ENG;Ipswich Town;24-289;2002;6;4;297;03.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+342;Jordan Pickford;eng ENG;Everton;32-262;1994;11;11;990;11.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+343;Ethan Pinnock;jm JAM;Coventry City;33-179;1993;10;9;823;09.jan;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+344;Yéremy Pino;es ESP;Crystal Palace;24-035;2002;11;10;763;08.mai;2;1;3;2;0;0;5;0;0.24;0.12;0.35;0.24;0.35;Matches
+345;Pedro Porro;es ESP;Tottenham;27-072;1999;7;5;423;04.jul;0;1;1;0;0;0;1;0;0.00;0.21;0.21;0.00;0.21;Matches
+346;Geovany Quenda;pt POR;Chelsea;19-208;2007;7;1;132;01.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+347;Jacob Ramsey;eng ENG;Newcastle;25-180;2001;6;0;146;01.jun;1;0;1;1;0;0;3;1;0.62;0.00;0.62;0.62;0.62;Matches
+348;Marcus Rashford;eng ENG;Manchester Utd;29-024;1997;6;4;352;03.sep;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+349;David Raya;es ESP;Arsenal;31-070;1995;11;11;969;10.aug;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+350;Rayan;br BRA;Bournemouth;20-113;2006;11;11;962;10.jul;1;0;1;1;0;0;0;0;0.09;0.00;0.09;0.09;0.09;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-351;Declan Rice;eng ENG;Arsenal;27-308;1999;10;10;822;09.jan;0;5;5;0;0;0;1;0;0.00;0.55;0.55;0.00;0.55;Matches
-352;Chris Richards;us USA;Crystal Palace;26-235;2000;10;10;900;10.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-353;Richarlison;br BRA;Tottenham;29-192;1997;1;1;67;0.7;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-354;Chris Rigg;eng ENG;Sunderland;19-153;2007;6;3;232;02.jun;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-355;Juan Riquelme Angulo;ec ECU;Sunderland;18-310;2008;1;0;10;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-356;Andy Robertson;sct SCO;Tottenham;32-252;1994;9;8;665;07.apr;0;2;2;0;0;0;0;0;0.00;0.27;0.27;0.00;0.27;Matches
-357;Antonee Robinson;us USA;Fulham;29-102;1997;9;9;789;08.aug;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-358;Joe Rodon;wls WAL;Leeds United;29-027;1997;3;2;124;01.apr;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-359;Álvaro Rodríguez;uy URU;Bournemouth;22-127;2004;6;0;63;0.7;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-360;Robin Roefs;nl NED;Sunderland;23-305;2003;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-361;Morgan Rogers;eng ENG;Chelsea;24-115;2002;10;10;880;09.aug;5;1;6;5;0;0;3;0;0.51;0.10;0.61;0.51;0.61;Matches
-362;Merlin Röhl;de GER;Everton;24-136;2002;7;7;591;06.jun;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-363;Jack Rudoni;eng ENG;Coventry City;26-176;2000;10;9;731;08.jan;3;0;3;2;1;1;1;0;0.37;0.00;0.37;0.25;0.25;Matches
-364;Matteo Ruggeri;it ITA;Aston Villa;24-130;2002;4;2;160;01.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-365;Carl Rushworth;eng ENG;Coventry City;25-139;2001;10;10;900;10.0;0;1;1;0;0;0;0;0;0.00;0.10;0.10;0.00;0.10;Matches
-366;Georginio Rutter;fr FRA;Brighton;24-212;2002;7;1;160;01.aug;0;2;2;0;0;0;0;0;0.00;jan.13;jan.13;0.00;jan.13;Matches
-367;Noah Sadiki;cd COD;Sunderland;21-336;2004;10;10;844;09.apr;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-368;Bukayo Saka;eng ENG;Arsenal;25-074;2001;7;7;596;06.jun;3;0;3;2;1;1;0;0;0.45;0.00;0.45;0.30;0.30;Matches
-369;Tatsuhiro Sakamoto;jp JPN;Coventry City;30-027;1996;6;4;399;04.apr;1;0;1;1;0;0;1;0;0.23;0.00;0.23;0.23;0.23;Matches
-370;Juanlu Sánchez;es ESP;Bournemouth;23-095;2003;1;0;19;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-371;Robert Sánchez;es ESP;Chelsea;29-000;1997;1;1;90;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-372;Ibrahim Sangaré;ci CIV;Nottingham;28-351;1997;6;1;161;01.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-373;Mamadou Sangare;ml MLI;Brentford;24-145;2002;10;7;615;06.aug;0;1;1;0;0;0;2;0;0.00;0.15;0.15;0.00;0.15;Matches
-374;Andrey Santos;br BRA;Manchester Utd;22-199;2004;6;4;329;03.jul;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-375;Ismaila Sarr;sn SEN;Crystal Palace;28-266;1998;2;0;17;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+351;Vitor Reis;br BRA;Manchester City;20-316;2006;1;0;2;0.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+352;Chadi Riad;ma MAR;Crystal Palace;23-160;2003;1;1;71;0.8;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+353;Declan Rice;eng ENG;Arsenal;27-314;1999;11;11;912;10.jan;0;5;5;0;0;0;2;0;0.00;0.49;0.49;0.00;0.49;Matches
+354;Chris Richards;us USA;Crystal Palace;26-241;2000;11;11;990;11.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+355;Richarlison;br BRA;Tottenham;29-198;1997;1;1;67;0.7;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+356;Chris Rigg;eng ENG;Sunderland;19-159;2007;6;3;232;02.jun;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+357;Juan Riquelme Angulo;ec ECU;Sunderland;18-316;2008;1;0;10;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+358;Andy Robertson;sct SCO;Tottenham;32-258;1994;10;8;677;07.mai;0;2;2;0;0;0;0;0;0.00;0.27;0.27;0.00;0.27;Matches
+359;Antonee Robinson;us USA;Fulham;29-108;1997;10;9;810;9.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+360;Joe Rodon;wls WAL;Leeds United;29-033;1997;4;2;129;01.apr;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+361;Álvaro Rodríguez;uy URU;Bournemouth;22-133;2004;6;0;63;0.7;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+362;Robin Roefs;nl NED;Sunderland;23-311;2003;11;11;990;11.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+363;Morgan Rogers;eng ENG;Chelsea;24-121;2002;11;11;970;10.aug;5;2;7;5;0;0;3;0;0.46;0.19;0.65;0.46;0.65;Matches
+364;Merlin Röhl;de GER;Everton;24-142;2002;8;8;659;07.mar;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+365;Jack Rudoni;eng ENG;Coventry City;26-182;2000;11;10;821;09.jan;3;2;5;2;1;1;1;0;0.33;0.22;0.55;0.22;0.44;Matches
+366;Matteo Ruggeri;it ITA;Aston Villa;24-136;2002;4;2;160;01.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+367;Carl Rushworth;eng ENG;Coventry City;25-145;2001;11;11;990;11.0;0;1;1;0;0;0;0;0;0.00;0.09;0.09;0.00;0.09;Matches
+368;Georginio Rutter;fr FRA;Brighton;24-218;2002;8;2;226;02.mai;0;2;2;0;0;0;0;0;0.00;0.80;0.80;0.00;0.80;Matches
+369;Noah Sadiki;cd COD;Sunderland;21-342;2004;11;11;934;10.apr;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+370;Bukayo Saka;eng ENG;Arsenal;25-080;2001;7;7;596;06.jun;3;0;3;2;1;1;0;0;0.45;0.00;0.45;0.30;0.30;Matches
+371;Tatsuhiro Sakamoto;jp JPN;Coventry City;30-033;1996;7;5;489;05.apr;2;0;2;2;0;0;1;0;0.37;0.00;0.37;0.37;0.37;Matches
+372;Juanlu Sánchez;es ESP;Bournemouth;23-101;2003;1;0;19;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+373;Robert Sánchez;es ESP;Chelsea;29-006;1997;1;1;90;1.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+374;Ibrahim Sangaré;ci CIV;Nottingham;28-357;1997;6;1;161;01.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+375;Mamadou Sangare;ml MLI;Brentford;24-151;2002;11;7;624;06.sep;0;1;1;0;0;0;2;0;0.00;0.14;0.14;0.00;0.14;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-376;Sávio;br BRA;Tottenham;22-222;2004;4;4;330;03.jul;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-377;Kevin Schade;de GER;Brentford;24-356;2001;10;9;777;08.jun;3;0;3;3;0;0;2;0;0.35;0.00;0.35;0.35;0.35;Matches
-378;Fabian Schär;ch SUI;Newcastle;34-333;1991;5;2;212;02.apr;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
-379;Kjell Scherpen;nl NED;Ipswich Town;26-299;2000;4;4;360;4.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-380;Xaver Schlager;at AUT;Nottingham;29-051;1997;10;9;757;08.apr;0;1;1;0;0;0;1;0;0.00;0.12;0.12;0.00;0.12;Matches
-381;Jannik Schuster;at AUT;Brentford;20-186;2006;4;3;299;03.mar;0;1;1;0;0;0;0;0;0.00;0.30;0.30;0.00;0.30;Matches
-382;Alex Scott;eng ENG;Bournemouth;23-089;2003;5;5;445;04.sep;1;0;1;1;0;0;1;0;0.20;0.00;0.20;0.20;0.20;Matches
-383;Matz Sels;be BEL;Nottingham;34-265;1992;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-384;Antoine Semenyo;gh GHA;Manchester City;26-315;2000;7;6;554;06.feb;2;3;5;2;0;0;0;0;0.32;0.49;0.81;0.32;0.81;Matches
-385;Marcos Senesi;ar ARG;Tottenham;29-192;1997;2;2;178;2.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-386;Benjamin Šeško;si SVN;Manchester Utd;23-171;2003;4;0;80;0.9;1;0;1;1;0;0;0;0;jan.13;0.00;jan.13;jan.13;jan.13;Matches
-387;Ryan Sessegnon;eng ENG;Fulham;26-184;2000;6;1;169;01.sep;1;0;1;1;0;0;0;1;0.53;0.00;0.53;0.53;0.53;Matches
-388;Luke Shaw;eng ENG;Manchester Utd;31-129;1995;5;5;423;04.jul;0;1;1;0;0;0;2;0;0.00;0.21;0.21;0.00;0.21;Matches
-389;António Silva;pt POR;Bournemouth;23-019;2003;10;10;900;10.0;0;0;0;0;0;0;4;0;0.00;0.00;0.00;0.00;0.00;Matches
-390;Ellis Simms;eng ENG;Coventry City;25-317;2001;4;1;119;01.mar;1;0;1;1;0;0;0;0;0.76;0.00;0.76;0.76;0.76;Matches
-391;Regan Slater;eng ENG;Hull City;27-068;1999;10;10;854;09.mai;0;1;1;0;0;0;2;0;0.00;0.11;0.11;0.00;0.11;Matches
-392;Adam Smith;eng ENG;Bournemouth;35-203;1991;10;10;846;09.apr;0;0;0;0;0;0;4;0;0.00;0.00;0.00;0.00;0.00;Matches
-393;Emile Smith Rowe;eng ENG;Fulham;26-113;2000;4;0;45;0.5;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-394;Dominic Solanke;eng ENG;Tottenham;29-065;1997;10;5;492;05.mai;1;1;2;1;0;0;1;0;0.18;0.18;0.37;0.18;0.37;Matches
-395;Julio Soler;ar ARG;Bournemouth;21-275;2005;1;0;7;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-396;Anton Stach;de GER;Leeds United;28-003;1998;9;7;678;07.mai;1;0;1;1;0;0;0;0;0.13;0.00;0.13;0.13;0.13;Matches
-397;Sean Steur;nl NED;Newcastle;18-311;2008;8;3;332;03.jul;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-398;Jørgen Strand Larsen;no NOR;Crystal Palace;26-285;2000;8;6;512;05.jul;1;0;1;1;0;0;0;0;0.18;0.00;0.18;0.18;0.18;Matches
-399;Elliot Stroud;se SWE;Hull City;24-149;2002;8;7;499;05.mai;0;1;1;0;0;0;3;0;0.00;0.18;0.18;0.00;0.18;Matches
-400;Pascal Struijk;nl NED;Brighton;27-099;1999;4;2;155;01.jul;0;0;0;0;0;0;1;1;0.00;0.00;0.00;0.00;0.00;Matches
+376;Andrey Santos;br BRA;Manchester Utd;22-205;2004;7;4;333;03.jul;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+377;Ismaila Sarr;sn SEN;Crystal Palace;28-272;1998;2;0;17;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+378;Sávio;br BRA;Tottenham;22-228;2004;5;4;356;4.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+379;Kevin Schade;de GER;Brentford;24-362;2001;11;9;802;08.sep;3;0;3;3;0;0;2;0;0.34;0.00;0.34;0.34;0.34;Matches
+380;Fabian Schär;ch SUI;Newcastle;34-339;1991;5;2;212;02.apr;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+381;Kjell Scherpen;nl NED;Ipswich Town;26-305;2000;4;4;360;4.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+382;Xaver Schlager;at AUT;Nottingham;29-057;1997;11;9;802;08.sep;0;1;1;0;0;0;1;0;0.00;0.11;0.11;0.00;0.11;Matches
+383;Jannik Schuster;at AUT;Brentford;20-192;2006;4;3;299;03.mar;0;1;1;0;0;0;0;0;0.00;0.30;0.30;0.00;0.30;Matches
+384;Alex Scott;eng ENG;Bournemouth;23-095;2003;6;5;467;05.feb;1;0;1;1;0;0;2;0;0.19;0.00;0.19;0.19;0.19;Matches
+385;Matz Sels;be BEL;Nottingham;34-271;1992;11;11;990;11.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+386;Antoine Semenyo;gh GHA;Manchester City;26-321;2000;7;6;554;06.feb;2;3;5;2;0;0;0;0;0.32;0.49;0.81;0.32;0.81;Matches
+387;Marcos Senesi;ar ARG;Tottenham;29-198;1997;3;3;268;3.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+388;Benjamin Šeško;si SVN;Manchester Utd;23-177;2003;4;0;80;0.9;1;0;1;1;0;0;0;0;jan.13;0.00;jan.13;jan.13;jan.13;Matches
+389;Ryan Sessegnon;eng ENG;Fulham;26-190;2000;7;2;251;02.aug;1;0;1;1;0;0;0;1;0.36;0.00;0.36;0.36;0.36;Matches
+390;Luke Shaw;eng ENG;Manchester Utd;31-135;1995;5;5;423;04.jul;0;1;1;0;0;0;2;0;0.00;0.21;0.21;0.00;0.21;Matches
+391;António Silva;pt POR;Bournemouth;23-025;2003;11;11;990;11.0;0;0;0;0;0;0;4;0;0.00;0.00;0.00;0.00;0.00;Matches
+392;Ellis Simms;eng ENG;Coventry City;25-323;2001;4;1;119;01.mar;1;0;1;1;0;0;0;0;0.76;0.00;0.76;0.76;0.76;Matches
+393;Regan Slater;eng ENG;Hull City;27-074;1999;11;11;944;10.mai;0;1;1;0;0;0;2;0;0.00;0.10;0.10;0.00;0.10;Matches
+394;Adam Smith;eng ENG;Bournemouth;35-209;1991;11;11;932;10.apr;0;0;0;0;0;0;4;0;0.00;0.00;0.00;0.00;0.00;Matches
+395;Emile Smith Rowe;eng ENG;Fulham;26-119;2000;4;0;45;0.5;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+396;Dominic Solanke;eng ENG;Tottenham;29-071;1997;11;6;555;06.feb;2;1;3;2;0;0;1;0;0.32;0.16;0.49;0.32;0.49;Matches
+397;Julio Soler;ar ARG;Bournemouth;21-281;2005;1;0;7;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+398;Anton Stach;de GER;Leeds United;28-009;1998;10;7;683;07.jun;1;0;1;1;0;0;0;0;0.13;0.00;0.13;0.13;0.13;Matches
+399;Sean Steur;nl NED;Newcastle;18-317;2008;9;4;377;04.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+400;Jørgen Strand Larsen;no NOR;Crystal Palace;26-291;2000;9;7;590;06.jun;2;1;3;2;0;0;0;0;0.31;0.15;0.46;0.31;0.46;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-401;Zion Suzuki;jp JPN;Aston Villa;24-089;2002;9;9;810;9.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-402;Michael Svoboda;at AUT;Brighton;28-034;1998;2;0;6;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-403;Dominik Szoboszlai;hu HUN;Liverpool;26-024;2000;8;7;572;06.apr;1;1;2;0;1;1;1;0;0.16;0.16;0.31;0.00;0.16;Matches
-404;Jocelin Ta Bi;ci CIV;Sunderland;21-282;2005;1;0;18;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-405;Chemsdine Talbi;ma MAR;Sunderland;21-193;2005;4;1;165;01.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-406;Ao Tanaka;jp JPN;Leeds United;28-069;1998;9;8;633;7.0;0;1;1;0;0;0;2;0;0.00;0.14;0.14;0.00;0.14;Matches
-407;Matt Targett;eng ENG;Hull City;31-061;1995;1;0;6;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-408;James Tarkowski;eng ENG;Everton;33-364;1992;10;10;900;10.0;1;1;2;1;0;0;2;0;0.10;0.10;0.20;0.10;0.20;Matches
-409;Marcus Tavernier;eng ENG;Bournemouth;27-241;1999;10;10;839;09.mar;5;0;5;5;0;0;4;0;0.54;0.00;0.54;0.54;0.54;Matches
-410;Loum Tchaouna;fr FRA;Coventry City;23-071;2003;5;2;217;02.apr;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-411;Mathys Tel;fr FRA;Tottenham;21-205;2005;8;6;479;05.mar;1;0;1;1;0;0;0;0;0.19;0.00;0.19;0.19;0.19;Matches
-412;Kenny Tete;nl NED;Fulham;31-040;1995;5;1;154;01.jul;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-413;Igor Thiago;br BRA;Brentford;25-145;2001;10;10;824;09.feb;2;2;4;2;0;1;4;1;0.22;0.22;0.44;0.22;0.44;Matches
-414;Malick Thiaw;de GER;Newcastle;25-102;2001;9;8;715;07.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-415;Bobby Thomas;eng ENG;Coventry City;25-292;2001;8;8;676;07.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-416;Sorba Thomas;wls WAL;Hull City;27-088;1999;5;3;273;3.0;0;1;1;0;0;0;0;0;0.00;0.33;0.33;0.00;0.33;Matches
-417;Brandon Thomas-Asante;gh GHA;Coventry City;27-324;1998;10;5;499;05.mai;0;2;2;0;0;0;0;0;0.00;0.36;0.36;0.00;0.36;Matches
-418;Youri Tielemans;be BEL;Manchester Utd;29-195;1997;9;9;653;07.mar;1;1;2;1;0;0;1;0;0.14;0.14;0.28;0.14;0.28;Matches
-419;Jurriën Timber;nl NED;Arsenal;25-154;2001;6;3;337;03.jul;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-420;Quinten Timber;nl NED;Crystal Palace;25-154;2001;6;6;447;5.0;0;1;1;0;0;0;0;0;0.00;0.20;0.20;0.00;0.20;Matches
-421;Takehiro Tomiyasu;jp JPN;Crystal Palace;28-013;1998;4;2;192;02.jan;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-422;Sandro Tonali;it ITA;Tottenham;26-194;2000;10;10;877;09.jul;0;1;1;0;0;0;1;0;0.00;0.10;0.10;0.00;0.10;Matches
-423;Victor Torp;dk DEN;Coventry City;27-111;1999;6;2;231;02.jun;0;1;1;0;0;0;1;0;0.00;0.39;0.39;0.00;0.39;Matches
-424;Pau Torres;es ESP;Aston Villa;29-306;1997;7;6;471;05.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-425;Alex Tóth;hu HUN;Bournemouth;21-026;2005;2;0;19;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+401;Elliot Stroud;se SWE;Hull City;24-155;2002;9;8;565;06.mar;0;1;1;0;0;0;3;0;0.00;0.16;0.16;0.00;0.16;Matches
+402;Pascal Struijk;nl NED;Brighton;27-105;1999;4;2;155;01.jul;0;0;0;0;0;0;1;1;0.00;0.00;0.00;0.00;0.00;Matches
+403;Zion Suzuki;jp JPN;Aston Villa;24-095;2002;10;10;900;10.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+404;Michael Svoboda;at AUT;Brighton;28-040;1998;2;0;6;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+405;Dominik Szoboszlai;hu HUN;Liverpool;26-030;2000;9;8;662;07.apr;2;1;3;1;1;1;1;0;0.27;0.14;0.41;0.14;0.27;Matches
+406;Jocelin Ta Bi;ci CIV;Sunderland;21-288;2005;1;0;18;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+407;Chemsdine Talbi;ma MAR;Sunderland;21-199;2005;5;2;255;02.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+408;Ao Tanaka;jp JPN;Leeds United;28-075;1998;10;9;718;8.0;0;1;1;0;0;0;2;0;0.00;0.13;0.13;0.00;0.13;Matches
+409;Matt Targett;eng ENG;Hull City;31-067;1995;1;0;6;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+410;James Tarkowski;eng ENG;Everton;34-005;1992;11;11;939;10.apr;1;1;2;1;0;0;2;1;0.10;0.10;0.19;0.10;0.19;Matches
+411;Marcus Tavernier;eng ENG;Bournemouth;27-247;1999;11;11;929;10.mar;5;1;6;5;0;0;4;0;0.48;0.10;0.58;0.48;0.58;Matches
+412;Loum Tchaouna;fr FRA;Coventry City;23-077;2003;5;2;217;02.apr;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+413;Mathys Tel;fr FRA;Tottenham;21-211;2005;8;6;479;05.mar;1;0;1;1;0;0;0;0;0.19;0.00;0.19;0.19;0.19;Matches
+414;Kenny Tete;nl NED;Fulham;31-046;1995;6;2;244;02.jul;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+415;Igor Thiago;br BRA;Brentford;25-151;2001;10;10;824;09.feb;2;2;4;2;0;1;4;1;0.22;0.22;0.44;0.22;0.44;Matches
+416;Malick Thiaw;de GER;Newcastle;25-108;2001;10;9;805;08.sep;1;0;1;1;0;0;1;0;0.11;0.00;0.11;0.11;0.11;Matches
+417;Bobby Thomas;eng ENG;Coventry City;25-298;2001;9;9;766;08.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+418;Sorba Thomas;wls WAL;Hull City;27-094;1999;6;3;318;03.mai;0;1;1;0;0;0;0;0;0.00;0.28;0.28;0.00;0.28;Matches
+419;Brandon Thomas-Asante;gh GHA;Coventry City;27-330;1998;11;5;520;05.aug;0;2;2;0;0;0;0;0;0.00;0.35;0.35;0.00;0.35;Matches
+420;Youri Tielemans;be BEL;Manchester Utd;29-201;1997;10;10;717;8.0;1;1;2;1;0;0;1;0;0.13;0.13;0.25;0.13;0.25;Matches
+421;Jurriën Timber;nl NED;Arsenal;25-160;2001;7;4;427;04.jul;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+422;Quinten Timber;nl NED;Crystal Palace;25-160;2001;7;7;519;05.aug;0;1;1;0;0;0;0;0;0.00;0.17;0.17;0.00;0.17;Matches
+423;Takehiro Tomiyasu;jp JPN;Crystal Palace;28-019;1998;4;2;192;02.jan;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+424;Sandro Tonali;it ITA;Tottenham;26-200;2000;10;10;877;09.jul;0;1;1;0;0;0;1;0;0.00;0.10;0.10;0.00;0.10;Matches
+425;Victor Torp;dk DEN;Coventry City;27-117;1999;7;3;301;03.mar;0;1;1;0;0;0;1;0;0.00;0.30;0.30;0.00;0.30;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-426;Bazoumana Touré;ci CIV;Newcastle;20-261;2006;6;0;122;01.apr;1;0;1;1;0;0;0;0;0.74;0.00;0.74;0.74;0.74;Matches
-427;James Trafford;eng ENG;Leeds United;24-039;2002;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-428;Adrien Truffert;fr FRA;Bournemouth;24-363;2001;10;10;893;09.sep;0;1;1;0;0;0;2;0;0.00;0.10;0.10;0.00;0.10;Matches
-429;Kostas Tsimikas;gr GRE;Liverpool;30-190;1996;4;1;78;0.9;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-430;Timur Tuterov;ua UKR;Sunderland;21-160;2005;2;1;83;0.9;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-431;Kostas Tzolakis;gr GRE;Hull City;24-010;2002;10;10;900;10.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-432;Christos Tzolis;gr GRE;Arsenal;24-292;2002;7;7;513;05.jul;0;1;1;0;0;0;2;0;0.00;0.18;0.18;0.00;0.18;Matches
-433;Destiny Udogie;it ITA;Tottenham;23-355;2002;5;2;175;01.sep;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-434;Virgil van Dijk;nl NED;Liverpool;35-133;1991;10;10;900;10.0;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
-435;Robinio Vaz;fr FRA;Hull City;19-274;2007;5;0;55;0.6;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-436;Micky van de Ven;nl NED;Tottenham;25-213;2001;9;8;737;08.feb;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
-437;Bart Verbruggen;nl NED;Brighton;24-092;2002;10;10;900;10.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-438;Luka Vušković;hr CRO;Brighton;19-267;2007;10;10;887;09.sep;1;0;1;1;0;0;0;0;0.10;0.00;0.10;0.10;0.10;Matches
-439;Christian Walton;eng ENG;Ipswich Town;31-009;1995;6;6;540;6.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-440;Aaron Wan-Bissaka;cd COD;Aston Villa;28-357;1997;6;3;275;03.jan;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-441;Danny Welbeck;eng ENG;Chelsea;35-357;1990;8;1;131;01.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-442;Adam Wharton;eng ENG;Crystal Palace;22-285;2004;10;10;883;09.aug;0;1;1;0;0;0;1;0;0.00;0.10;0.10;0.00;0.10;Matches
-443;Ben White;eng ENG;Arsenal;29-041;1997;7;7;532;05.sep;0;3;3;0;0;0;0;0;0.00;0.51;0.51;0.00;0.51;Matches
-444;Mats Wieffer;nl NED;Brighton;27-002;1999;4;2;228;02.mai;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-445;Luca Williams Barnett;eng ENG;Tottenham;18-048;2008;2;0;11;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-446;Neco Williams;wls WAL;Nottingham;25-219;2001;10;10;893;09.sep;1;0;1;1;0;0;1;0;0.10;0.00;0.10;0.10;0.10;Matches
-447;Estêvão Willian;br BRA;Chelsea;19-208;2007;8;1;184;2.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-448;Joe Willock;eng ENG;Newcastle;27-090;1999;10;7;568;06.mar;2;0;2;2;0;0;0;0;0.32;0.00;0.32;0.32;0.32;Matches
-449;Callum Wilson;eng ENG;Brentford;34-264;1992;7;0;64;0.7;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
-450;Harry Wilson;wls WAL;Leeds United;29-241;1997;8;3;329;03.jul;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+426;Pau Torres;es ESP;Aston Villa;29-312;1997;8;7;561;06.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+427;Alex Tóth;hu HUN;Bournemouth;21-032;2005;2;0;19;0.2;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+428;Bazoumana Touré;ci CIV;Newcastle;20-267;2006;6;0;122;01.apr;1;0;1;1;0;0;0;0;0.74;0.00;0.74;0.74;0.74;Matches
+429;James Trafford;eng ENG;Leeds United;24-045;2002;11;11;990;11.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+430;Adrien Truffert;fr FRA;Bournemouth;25-004;2001;11;11;983;10.sep;0;1;1;0;0;0;2;0;0.00;0.09;0.09;0.00;0.09;Matches
+431;Kostas Tsimikas;gr GRE;Liverpool;30-196;1996;4;1;78;0.9;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+432;Timur Tuterov;ua UKR;Sunderland;21-166;2005;2;1;83;0.9;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+433;Kostas Tzolakis;gr GRE;Hull City;24-016;2002;11;11;990;11.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+434;Christos Tzolis;gr GRE;Arsenal;24-298;2002;8;7;534;05.sep;0;1;1;0;0;0;2;0;0.00;0.17;0.17;0.00;0.17;Matches
+435;Destiny Udogie;it ITA;Tottenham;23-361;2002;6;3;253;02.aug;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+436;Virgil van Dijk;nl NED;Liverpool;35-139;1991;11;11;990;11.0;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+437;Robinio Vaz;fr FRA;Hull City;19-280;2007;5;0;55;0.6;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+438;Micky van de Ven;nl NED;Tottenham;25-219;2001;9;8;737;08.feb;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+439;Bart Verbruggen;nl NED;Brighton;24-098;2002;11;11;990;11.0;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+440;Luka Vušković;hr CRO;Brighton;19-273;2007;11;11;977;10.sep;1;0;1;1;0;0;1;0;0.09;0.00;0.09;0.09;0.09;Matches
+441;Christian Walton;eng ENG;Ipswich Town;31-015;1995;7;7;630;7.0;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+442;Aaron Wan-Bissaka;cd COD;Aston Villa;28-363;1997;7;4;365;04.jan;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+443;Danny Welbeck;eng ENG;Chelsea;35-363;1990;9;1;158;01.aug;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+444;Adam Wharton;eng ENG;Crystal Palace;22-291;2004;11;11;973;10.aug;0;1;1;0;0;0;2;0;0.00;0.09;0.09;0.00;0.09;Matches
+445;Ben White;eng ENG;Arsenal;29-047;1997;7;7;532;05.sep;0;3;3;0;0;0;0;0;0.00;0.51;0.51;0.00;0.51;Matches
+446;Mats Wieffer;nl NED;Brighton;27-008;1999;4;2;228;02.mai;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+447;Luca Williams Barnett;eng ENG;Tottenham;18-054;2008;3;1;74;0.8;1;0;1;1;0;0;1;0;jan.22;0.00;jan.22;jan.22;jan.22;Matches
+448;Neco Williams;wls WAL;Nottingham;25-225;2001;11;11;964;10.jul;1;0;1;1;0;0;1;0;0.09;0.00;0.09;0.09;0.09;Matches
+449;Estêvão Willian;br BRA;Chelsea;19-214;2007;9;2;247;02.jul;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+450;Joe Willock;eng ENG;Newcastle;27-096;1999;11;8;650;07.feb;2;1;3;2;0;0;0;0;0.28;0.14;0.42;0.28;0.42;Matches
 Rk;Player;Nation;Squad;Age;Born;MP;Starts;Min;90s;Gls;Ast;G+A;G-PK;PK;PKatt;CrdY;CrdR;Gls;Ast;G+A;G-PK;G+A-PK;Matches
-451;Florian Wirtz;de GER;Liverpool;23-199;2003;10;10;790;08.aug;1;3;4;1;0;0;1;0;0.11;0.34;0.46;0.11;0.46;Matches
-452;Yoane Wissa;cd COD;Newcastle;30-076;1996;10;8;708;07.sep;1;1;2;1;0;1;3;0;0.13;0.13;0.25;0.13;0.25;Matches
-453;Nick Woltemade;de GER;Newcastle;24-277;2002;1;0;20;0.2;0;1;1;0;0;0;0;0;0.00;apr.50;apr.50;0.00;apr.50;Matches
-454;Chris Wood;nz NZL;Nottingham;34-346;1991;8;0;117;01.mar;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-455;Granit Xhaka;ch SUI;Sunderland;34-052;1992;10;10;813;9.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
-456;Malick Yalcouye;ci CIV;Brighton;21-000;2005;10;3;327;03.jun;2;0;2;2;0;0;0;0;0.55;0.00;0.55;0.55;0.55;Matches
-457;Yehor Yarmoliuk;ua UKR;Brentford;22-262;2004;8;4;373;04.jan;1;1;2;1;0;0;1;1;0.24;0.24;0.48;0.24;0.48;Matches
-458;Ryan Yates;eng ENG;Nottingham;28-362;1997;2;1;123;01.apr;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-459;Caleb Yirenkyi;gh GHA;Coventry City;20-307;2006;10;8;648;07.feb;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
-460;Zadok Yohanna;ng NGA;Brighton;19-142;2007;1;0;13;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-461;Leny Yoro;fr FRA;Manchester Utd;21-005;2005;7;5;442;04.sep;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-462;Joshua Zirkzee;nl NED;Manchester Utd;25-180;2001;6;0;95;01.jan;1;0;1;1;0;0;1;0;0.95;0.00;0.95;0.95;0.95;Matches
-463;Martín Zubimendi;es ESP;Arsenal;27-289;1999;7;0;107;01.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
-464;Martin Ødegaard;no NOR;Arsenal;27-336;1998;10;10;824;09.feb;3;0;3;3;0;0;1;0;0.33;0.00;0.33;0.33;0.33;Matches
+451;Callum Wilson;eng ENG;Brentford;34-270;1992;8;1;154;01.jul;0;0;0;0;0;0;1;0;0.00;0.00;0.00;0.00;0.00;Matches
+452;Harry Wilson;wls WAL;Leeds United;29-247;1997;9;3;330;03.jul;0;1;1;0;0;0;1;0;0.00;0.27;0.27;0.00;0.27;Matches
+453;Florian Wirtz;de GER;Liverpool;23-205;2003;11;11;880;09.aug;2;4;6;2;0;0;1;0;0.20;0.41;0.61;0.20;0.61;Matches
+454;Yoane Wissa;cd COD;Newcastle;30-082;1996;11;8;716;8.0;1;1;2;1;0;1;3;0;0.13;0.13;0.25;0.13;0.25;Matches
+455;Nick Woltemade;de GER;Newcastle;24-283;2002;1;0;20;0.2;0;1;1;0;0;0;0;0;0.00;apr.50;apr.50;0.00;apr.50;Matches
+456;Chris Wood;nz NZL;Nottingham;34-352;1991;9;0;136;01.mai;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+457;Granit Xhaka;ch SUI;Sunderland;34-058;1992;10;10;813;9.0;0;0;0;0;0;0;2;0;0.00;0.00;0.00;0.00;0.00;Matches
+458;Malick Yalcouye;ci CIV;Brighton;21-006;2005;10;3;327;03.jun;2;0;2;2;0;0;0;0;0.55;0.00;0.55;0.55;0.55;Matches
+459;Yehor Yarmoliuk;ua UKR;Brentford;22-268;2004;9;5;446;5.0;1;1;2;1;0;0;1;1;0.20;0.20;0.40;0.20;0.40;Matches
+460;Ryan Yates;eng ENG;Nottingham;29-003;1997;3;2;168;01.sep;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+461;Caleb Yirenkyi;gh GHA;Coventry City;20-313;2006;10;8;648;07.feb;0;0;0;0;0;0;3;0;0.00;0.00;0.00;0.00;0.00;Matches
+462;Zadok Yohanna;ng NGA;Brighton;19-148;2007;1;0;13;0.1;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+463;Leny Yoro;fr FRA;Manchester Utd;21-011;2005;8;6;449;5.0;0;0;0;0;0;0;0;1;0.00;0.00;0.00;0.00;0.00;Matches
+464;Joshua Zirkzee;nl NED;Manchester Utd;25-186;2001;7;0;140;01.jun;1;0;1;1;0;0;1;0;0.64;0.00;0.64;0.64;0.64;Matches
+465;Martín Zubimendi;es ESP;Arsenal;27-295;1999;7;0;107;01.feb;0;0;0;0;0;0;0;0;0.00;0.00;0.00;0.00;0.00;Matches
+466;Martin Ødegaard;no NOR;Arsenal;27-342;1998;11;11;913;10.jan;3;1;4;3;0;0;1;0;0.30;0.10;0.39;0.30;0.39;Matches

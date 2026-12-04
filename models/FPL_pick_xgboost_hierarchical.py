@@ -7,7 +7,7 @@ import time
 
 
 my_players = [
-    {'web_name': 'Dubravka', 'selling_price': 40, 'element_type': 1},
+    {'web_name': 'Dubravka', 'selling_price': 39, 'element_type': 1},
     {'web_name': 'Verbruggen', 'selling_price': 46, 'element_type': 1},
     
     {'web_name': 'Colwill', 'selling_price': 48, 'element_type': 2},
@@ -22,7 +22,7 @@ my_players = [
     {'web_name': 'Tavernier', 'selling_price': 65, 'element_type': 3},
     {'web_name': 'Enciso', 'selling_price': 55, 'element_type': 3},
     
-    {'web_name': 'Evanilson', 'selling_price': 62, 'element_type': 4},
+    {'web_name': 'Evanilson', 'selling_price': 63, 'element_type': 4},
     {'web_name': 'Isak', 'selling_price': 91, 'element_type': 4},
     {'web_name': 'Haaland', 'selling_price': 156, 'element_type': 4},
 ]
@@ -33,7 +33,7 @@ my_players = [
 
 
 bank = 19 #in 10ths of M
-free_transfers = 2
+free_transfers = 3
 save_transfers_for_later = 4 #transfers left at end of last round-1 (no need to put higher than 4)
 
 forward_price_limit = -1 #in millions
@@ -252,7 +252,7 @@ def remove_unrealistic(predictions, reference, name, model_name):
     if sum(selected) > 0:
         print(name, ':', sum(selected), 'unrealistic', model_name, 'predictions set to NaN')
 
-    return selected
+    return predictions
 
 
 #https://discord.gg/cjY37fv
@@ -1142,7 +1142,7 @@ while True:
                         local_pred, _ = model_predict(player_model, predicting_df)
                         
                         #remove unlikely values
-                        remove_unrealistic(local_pred, all_rows.local_predictions, name, 'local')
+                        local_pred = remove_unrealistic(local_pred, all_rows.local_predictions, name, 'local')
                         
                         predicting_df["local_predictions"] = local_pred
                     except: 
@@ -1162,23 +1162,24 @@ while True:
             element_pred, _ = model_predict(element_model, predicting_df)
             
             #remove unlikely values
-            selected_el = remove_unrealistic(element_pred, all_rows.element_predictions, name, 'element')
+            element_pred = remove_unrealistic(element_pred, all_rows.element_predictions, name, 'element')            
             
-            predicting_df["element_predictions"] = element_pred.copy()
             
             #all. used where the element prediction is unrealistic
             all_predictions, all_data = model_predict(all_model_summary, predicting_df)
+            all_predictions = remove_unrealistic( all_predictions, all_rows.element_predictions, name, 'all')            
             
-            #element_pred[selected_el] = all_predictions[selected_el]
             
-            #player_predictions = element_pred
-            #limit to the range of points in the training data. clip instead of nan,
-            #since there is no fallback model and nan would break the team optimization
-            unrealistic_all = (all_predictions < min_training_points) | (all_predictions > max_training_points)
-            if sum(unrealistic_all) > 0:
-                print(name, ':', sum(unrealistic_all), 'unrealistic all predictions clipped')
+            # #element_pred[selected_el] = all_predictions[selected_el]
             
-            player_predictions = np.clip(all_predictions, min_training_points, max_training_points)
+            # #player_predictions = element_pred
+            # #limit to the range of points in the training data. clip instead of nan,
+            # #since there is no fallback model and nan would break the team optimization
+            # unrealistic_all = (all_predictions < min_training_points) | (all_predictions > max_training_points)
+            # if sum(unrealistic_all) > 0:
+            #     print(name, ':', sum(unrealistic_all), 'unrealistic all predictions clipped')
+            
+            # player_predictions = np.clip(all_predictions, min_training_points, max_training_points)
             
             
             #prediciting one by one:

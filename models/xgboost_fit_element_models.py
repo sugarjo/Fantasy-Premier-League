@@ -269,7 +269,7 @@ for pos in range(1,5):
                             algo = atpe.suggest,
                             trials = new_trials,
                             max_evals=99999999,
-                            early_stop_fn=no_progress_loss(750)
+                            early_stop_fn=no_progress_loss(200)#(750)
                             )
             
             pickle.dump(new_trials, open(tested_hyperparam_path, "wb"))
