@@ -43,6 +43,11 @@ from fpl_model_utils import (TEMPORAL_FEATURES, UNKNOWN_FEATURES, LOCAL_FEATURES
 #the last complete season. seasons after this are not used
 holdout_season = '2025-26'
 
+#leak test: replace the points of the held-out season with random points (features are unchanged)
+#and save to a separate file. run once with False and once with True, then run compare_holdout.py.
+#all predictions must be identical, otherwise a target of the held-out season leaks into a model
+leak_test = False
+
 directories = r'C:\Users\jorgels\Github\Fantasy-Premier-League\data'
 
 try:
@@ -54,6 +59,10 @@ except:
 data_path = r"\\platon.uio.no\med-imb-u1\jorgels\fantasy\model_data.pkl"
 local_model_directory = r"\\platon.uio.no\med-imb-u1\jorgels\fantasy\local_models"
 output_path = r"\\platon.uio.no\med-imb-u1\jorgels\fantasy\holdout_predictions.pkl"
+leak_test_output_path = r"\\platon.uio.no\med-imb-u1\jorgels\fantasy\holdout_predictions_leak_test.pkl"
+
+if leak_test:
+    output_path = leak_test_output_path
 
 
 def load_trial_hyperparams(path, features):
@@ -104,6 +113,12 @@ data = data.drop(columns=[c for c in ['split', 'local_predictions', 'local_const
 #no data after the held-out season
 seasons = data['season'].astype(str)
 data = data.loc[seasons <= holdout_season].copy()
+
+if leak_test:
+    print('LEAK TEST: the points of the held-out season are replaced with random points')
+    held_out = (data['season'].astype(str) == holdout_season).values
+    rng = np.random.default_rng(0)
+    data.loc[held_out, 'total_points'] = pd.array(rng.integers(-1, 20, held_out.sum()), dtype='Int64')
 is_holdout = (data['season'].astype(str) == holdout_season).values
 is_train = ~is_holdout
 
