@@ -31,8 +31,8 @@ except:
 
 season = "2026-27"
 
-build_from_scratch = True
-check_last_data = False
+build_from_scratch = False
+check_last_data = True
 
 temporal_window = 9
     

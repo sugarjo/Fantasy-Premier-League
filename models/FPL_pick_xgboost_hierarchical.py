@@ -8,22 +8,22 @@ import time
 
 my_players = [
     {'web_name': 'Dubravka', 'selling_price': 39, 'element_type': 1},
-    {'web_name': 'Verbruggen', 'selling_price': 46, 'element_type': 1},
+    {'web_name': 'Verbruggen', 'selling_price': 47, 'element_type': 1},
     
     {'web_name': 'Colwill', 'selling_price': 48, 'element_type': 2},
-    {'web_name': 'Konsa', 'selling_price': 46, 'element_type': 2},
-    {'web_name': "Calafiori", 'selling_price': 58, 'element_type': 2},
-    {'web_name': 'Robinson', 'selling_price': 44, 'element_type': 2},
-    {'web_name': "De Cuyper", 'selling_price': 54, 'element_type': 2},
+    {'web_name': 'Araujo', 'selling_price': 55, 'element_type': 2},
+    {'web_name': "Calafiori", 'selling_price': 57, 'element_type': 2},
+    {'web_name': 'Vuskovic', 'selling_price': 53, 'element_type': 2},
+    {'web_name': "De Cuyper", 'selling_price': 55, 'element_type': 2},
     
     {'web_name': 'Rayan', 'selling_price': 63, 'element_type': 3},
-    {'web_name': 'Palmer', 'selling_price': 97, 'element_type': 3},
-    {'web_name': 'Dewsbury-Hall', 'selling_price': 66, 'element_type': 3},
-    {'web_name': 'Tavernier', 'selling_price': 65, 'element_type': 3},
+    {'web_name': 'Palmer', 'selling_price': 96, 'element_type': 3},
+    {'web_name': 'Ødegaard', 'selling_price': 67, 'element_type': 3},
+    {'web_name': 'Tavernier', 'selling_price': 66, 'element_type': 3},
     {'web_name': 'Enciso', 'selling_price': 55, 'element_type': 3},
     
     {'web_name': 'Evanilson', 'selling_price': 63, 'element_type': 4},
-    {'web_name': 'Isak', 'selling_price': 91, 'element_type': 4},
+    {'web_name': 'Isak', 'selling_price': 92, 'element_type': 4},
     {'web_name': 'Haaland', 'selling_price': 156, 'element_type': 4},
 ]
 
@@ -32,8 +32,8 @@ my_players = [
 
 
 
-bank = 19 #in 10ths of M
-free_transfers = 3
+bank = 0 #in 10ths of M
+free_transfers = 2
 save_transfers_for_later = 4 #transfers left at end of last round-1 (no need to put higher than 4)
 
 forward_price_limit = -1 #in millions
@@ -91,7 +91,7 @@ manual_pred = 1
 #
 #afcon_players = ['Foster', 'Ouattara', 'Agbadou', 'M.Salah', 'Sarr', 'Doucouré', 'Ndіaye', 'Gueye', 'Iwobi', 'Bassey', 'Mbeumo', 'Mazraoui', 'Amad', 'Wissa', 'Aina', 'Boly', 'Sangaré', 'P.M.Sarr', 'Traoré', 'Diouf', 'Wan-Bissaka']
 afcon_players = []
-manual_blanks = {6: ['Foden'], 9: ['Pedro Porro', 'Matheus N.', 'Isak']}
+manual_blanks = {13: ['Vuskovic', 'Rice']}
 
 #GW               
 manual_blank = {}#{34: {'BUR': ['MCI'], 'BHA': ['CHE'], 'ARS': ['NEW'], 'LIV': ['CRY']}}
@@ -1166,8 +1166,11 @@ while True:
             
             
             #all. used where the element prediction is unrealistic
+            predicting_df['element_predictions'] = element_pred
+            
+            
             all_predictions, all_data = model_predict(all_model_summary, predicting_df)
-            all_predictions = remove_unrealistic( all_predictions, all_rows.element_predictions, name, 'all')            
+            all_predictions = remove_unrealistic(all_predictions, all_rows.element_predictions, name, 'all')            
             
             
             # #element_pred[selected_el] = all_predictions[selected_el]
@@ -1181,7 +1184,6 @@ while True:
             
             # player_predictions = np.clip(all_predictions, min_training_points, max_training_points)
             
-            
             #prediciting one by one:
             for game in gws.iterrows():
     
@@ -1190,7 +1192,8 @@ while True:
                 
                 gw = game[1].gameweek           
             
-                estimated = player_predictions[game_idx]
+                #estimated = all_predictions[game_idx]
+                estimated = element_pred[game_idx]
                 
                 #estimated = (10**estimated) - 1 + min_y
     

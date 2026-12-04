@@ -222,16 +222,16 @@ for pos in range(1,5):
     
     space={ 'early_stopping_rounds': hp.quniform("early_stopping_rounds", 1, 5500, 1),
             'eval_fraction': hp.uniform('eval_fraction', min_eval_fraction, 0.45),
-            'learning_rate': hp.loguniform('learning_rate', np.log(0.001), np.log(5)),
-            'max_bin':  hp.qloguniform('max_bin', np.log(2), np.log(175), 1),
-            'max_delta_step': hp.uniform('max_delta_step', 0, 9200),
-            'max_depth': hp.qloguniform("max_depth", np.log(1), np.log(900), 1), 
+            'learning_rate': hp.loguniform('learning_rate', np.log(0.001), np.log(5)), #too high? 0.36
+            'max_bin':  hp.qloguniform('max_bin', np.log(2), np.log(175), 1), 
+            'max_delta_step': hp.uniform('max_delta_step', 0, 10000),
+            'max_depth': hp.qloguniform("max_depth", np.log(1), np.log(900), 1), #too high 52
             'max_leaves': hp.quniform('max_leaves', 0, 4000, 1),
-            'min_child_weight' : hp.uniform('min_child_weight', 0, 3000),
-            'min_split_loss': hp.loguniform('min_split_loss', np.log(0.001), np.log(200)), #log?
+            'min_child_weight' : hp.uniform('min_child_weight', 0, 3000), #too high 824
+            'min_split_loss': hp.loguniform('min_split_loss', np.log(0.001), np.log(200)), #too high? 0.13
             'n_estimators': hp.quniform('n_estimators', 2, 65000, 1),
-            'reg_alpha': hp.uniform('reg_alpha', 0.01, 1500),
-            'reg_lambda' : hp.uniform('reg_lambda', 0, 50000),            
+            'reg_alpha': hp.uniform('reg_alpha', 0.01, 1500), #too high 180
+            'reg_lambda' : hp.uniform('reg_lambda', 0, 50000), #too high 13500
             'subsample': hp.uniform('subsample', 0.1, 1),
             'colsample_bytree': hp.uniform('colsample_bytree', 0.1, 1),
             'colsample_bylevel': hp.uniform('colsample_bylevel', 0.1, 1),
@@ -269,7 +269,7 @@ for pos in range(1,5):
                             algo = atpe.suggest,
                             trials = new_trials,
                             max_evals=99999999,
-                            early_stop_fn=no_progress_loss(200)#(750)
+                            early_stop_fn=no_progress_loss(400)#(750)
                             )
             
             pickle.dump(new_trials, open(tested_hyperparam_path, "wb"))
